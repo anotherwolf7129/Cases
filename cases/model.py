@@ -12,9 +12,9 @@ import pandas as pd
 from .features import CATEGORICAL, FEATURES, to_model_frame
 
 PARAMS = dict(
-    objective="binary", learning_rate=0.03, n_estimators=400, num_leaves=15,
-    min_child_samples=40, subsample=0.8, subsample_freq=1, colsample_bytree=0.8,
-    reg_lambda=1.0, cat_smooth=20, verbose=-1, random_state=7,
+    objective="binary", learning_rate=0.03, n_estimators=200, num_leaves=7,
+    min_child_samples=80, subsample=0.8, subsample_freq=1, colsample_bytree=0.8,
+    reg_lambda=5.0, cat_smooth=50, verbose=-1, random_state=7,
 )
 
 

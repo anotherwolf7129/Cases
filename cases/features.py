@@ -26,8 +26,9 @@ CATEGORICAL = [
 NUMERIC = [
     "term", "source_pet_rate", "issue_pet_rate", "petgroup_pet_rate", "court_pet_rate",
     "bench_median_lib", "bench_vs_lower", "bench_area_vs_lower", "bench_pet_rate",
-    "us_party",
+    "us_party", "arg_turn_diff", "arg_word_diff", "arg_justices_tilt", "us_amicus",
 ]
+ARGUMENT = ["arg_turn_diff", "arg_word_diff", "arg_justices_tilt", "us_amicus"]
 FEATURES = CATEGORICAL + NUMERIC
 
 SMOOTH = 10  # pseudo-count for smoothed rates
@@ -35,11 +36,27 @@ WINDOW = 10  # terms of history used for court-level rates
 JUSTICE_WINDOW = 6  # terms of history used for each justice
 
 
-def load_cases(path):
+def attach_arguments(df, path):
+    """Add oral argument features, matched on term and docket number."""
+    try:
+        a = pd.read_csv(path, dtype={"docket": str, "term": str})
+    except FileNotFoundError:
+        return df
+    a["key"] = a["term"].str.strip() + "|" + a["docket"].str.strip()
+    a = a.drop_duplicates("key").set_index("key")
+    key = df["term"].astype(int).astype(str) + "|" + df["docket"].astype(str).str.strip()
+    for col in ARGUMENT:
+        df[col] = key.map(a[col]).values
+    return df
+
+
+def load_cases(path, argument_path=None):
     df = pd.read_csv(path, encoding="latin-1", low_memory=False)
     df = df[df["decisionType"].isin(KEEP_DECISION_TYPES)]
     df = df[df["partyWinning"].isin([0, 1])].copy()
     df["y"] = df["partyWinning"].astype(int)
+    if argument_path is not None:
+        df = attach_arguments(df, argument_path)
     return df
 
 
@@ -75,6 +92,8 @@ def _base_columns(df):
     pet_us = out["pet_group"] == "federal government"
     resp_us = out["resp_group"] == "federal government"
     out["us_party"] = np.select([pet_us, resp_us], [1, -1], 0)
+    for col in ARGUMENT:  # oral argument counts, missing before 2000 or before argument
+        out[col] = pd.to_numeric(df[col], errors="coerce") if col in df else np.nan
     return out
 
 
@@ -137,7 +156,8 @@ class History:
                     vals.append((m * c + SMOOTH * prof.loc[j, "lib"]) / (c + SMOOTH))
                 else:
                     vals.append(prof.loc[j, "lib"])
-            area_med[area] = float(np.nanmedian(vals))
+            vals = [x for x in vals if pd.notna(x)]
+            area_med[area] = float(np.median(vals)) if vals else med
         area_lib = rows["issue_area"].map(area_med)
         # positive: the bench leans the same way the lower court ruled (favors affirming)
         sign = rows["lc_dir"].map({"2": 1.0, "1": -1.0}).fillna(0.0)

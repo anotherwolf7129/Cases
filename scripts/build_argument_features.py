@@ -16,7 +16,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 
-from cases.argument import argument_features, summarize  # noqa: E402
+from cases.argument import argument_features, summarize, us_amicus  # noqa: E402
 
 OUT = pathlib.Path("data/argument_features.csv")
 
@@ -37,7 +37,8 @@ def rows_from_dir(d):
             continue
         s = summarize(tot, per_j)
         yield dict(term=detail.get("term"), docket=(detail.get("docket_number") or "").strip(),
-                   name=detail.get("name"), **tot, **{k: round(v, 4) for k, v in s.items()})
+                   name=detail.get("name"), **tot, **{k: round(v, 4) for k, v in s.items()},
+                   us_amicus=us_amicus(detail))
 
 
 def main():
@@ -49,7 +50,8 @@ def main():
         for r in rows_from_dir(d):
             rows[(str(r["term"]), r["docket"])] = r
     fields = ["term", "docket", "name", "pet_turns", "resp_turns", "pet_words", "resp_words",
-              "arg_turn_diff", "arg_word_diff", "arg_justices_tilt"]
+              "pet_seconds", "resp_seconds",
+              "arg_turn_diff", "arg_word_diff", "arg_justices_tilt", "us_amicus"]
     with OUT.open("w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()

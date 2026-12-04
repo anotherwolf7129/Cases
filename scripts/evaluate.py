@@ -38,6 +38,21 @@ def main():
     by_term.to_csv(OUT / "backtest_by_term.csv", index=False)
     rows = [summarize(by_term, a, b) for a, b in [(1970, 2025), (1970, 1999), (2000, 2025),
                                                  (2016, 2025)]]
+    # extra diagnostics for the era with argument transcripts
+    from sklearn.metrics import roc_auc_score
+    d = X.loc[preds.dropna().index].assign(p=preds.dropna())
+    extra = []
+    for lo, hi in [(2000, 2025), (2016, 2025)]:
+        e = d[(d["term"] >= lo) & (d["term"] <= hi)]
+        base_p = e["term"].map(lambda t: X[(X["term"] < t) & (X["term"] >= t - 10)]["y"].mean())
+        resp = e[e["p"] < 0.5]
+        conf = e[(e["p"] >= 0.8) | (e["p"] <= 0.35)]
+        extra.append(dict(
+            period=f"{lo}-{hi}", auc=roc_auc_score(e["y"], e["p"]),
+            brier=((e["p"] - e["y"]) ** 2).mean(), brier_base=((base_p - e["y"]) ** 2).mean(),
+            n_resp=len(resp), resp_right=(resp["y"] == 0).mean() if len(resp) else float("nan"),
+            n_conf=len(conf), conf_right=((conf["p"] >= 0.5) == conf["y"]).mean(),
+        ))
     s = pd.DataFrame(rows)
     lines = ["# Backtest", "",
              "Each term is predicted by a model trained only on earlier terms.",
@@ -48,7 +63,20 @@ def main():
     for r in rows:
         lines.append(f"| {r['period']} | {r['cases']} | {r['model']:.1%} | "
                      f"{r['always_petitioner']:.1%} | {r['null_last10']:.1%} | {r['brier']:.3f} |")
+    lines += ["", "## Beyond accuracy", "",
+              "The Court reverses about two thirds of the cases it hears, so always picking the "
+              "petitioner is a strong baseline. The model's value is in its probabilities: a lower "
+              "Brier score than the base rate means its probabilities are more informative, and "
+              "AUC measures how well it ranks likely reversals above likely affirmances "
+              "(0.5 is chance).", "",
+              "| Terms | AUC | Brier (model) | Brier (base rate) | Respondent picks right | "
+              "Confident picks right |", "|---|---|---|---|---|---|"]
+    for r in extra:
+        lines.append(f"| {r['period']} | {r['auc']:.3f} | {r['brier']:.3f} | {r['brier_base']:.3f} | "
+                     f"{r['resp_right']:.0%} of {r['n_resp']} | {r['conf_right']:.0%} of {r['n_conf']} |")
+    lines += ["", "Confident picks are forecasts with p(petitioner) of at least 0.80 or at most 0.35."]
     (OUT / "backtest.md").write_text("\n".join(lines) + "\n")
+    print(pd.DataFrame(extra).to_string(index=False))
     print(s.to_string(index=False))
 
 

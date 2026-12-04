@@ -71,6 +71,32 @@ def factor_sentence(feat, row, stats):
     if feat == "jurisdiction":
         return "The case came by writ of certiorari." if str(row["jurisdiction"]) == "1" \
             else "The case came by a route other than certiorari."
+    if feat == "us_amicus":
+        u = row.get("us_amicus")
+        if pd.isna(u) or int(u) == 0:
+            return "The United States did not argue as a friend of the court (amicus) for either side."
+        side = "petitioner" if int(u) > 0 else "respondent"
+        return (f"The United States argued as amicus supporting the {side}. Since 2000, the side "
+                f"the Solicitor General supports has usually won.")
+    if feat in ("arg_word_diff", "arg_turn_diff", "arg_justices_tilt"):
+        if pd.isna(row.get(feat)):
+            return "No oral argument transcript yet."
+        wd = row["arg_word_diff"]
+        more = "respondent's" if wd > 0 else "petitioner's"
+        share = 50 * (1 + abs(wd))
+        if feat == "arg_justices_tilt":
+            n = int(abs(row["arg_justices_tilt"]))
+            side = "respondent" if row["arg_justices_tilt"] > 0 else "petitioner"
+            return (f"At oral argument, {n} more justices spoke mostly to the {side}'s lawyers "
+                    f"than to the other side. The side questioned more usually loses.")
+        if feat == "arg_turn_diff":
+            td = row["arg_turn_diff"]
+            side = "respondent" if td > 0 else "petitioner"
+            return (f"At oral argument, the justices interrupted or questioned the {side}'s side "
+                    f"more often ({50 * (1 + abs(td)):.0f}% of justice turns). The side questioned "
+                    f"more usually loses.")
+        return (f"At oral argument, {share:.0f}% of the justices' words came during the {more} "
+                f"time at the lectern. The side the justices talk at more usually loses.")
     if feat == "term":
         return f"Long-run trend in how often petitioners win, as of the {t} term."
     return feat

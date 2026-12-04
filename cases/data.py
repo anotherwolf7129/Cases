@@ -17,4 +17,5 @@ def _find(kind):
 
 
 def load_all():
-    return load_cases(_find("case")), load_votes(_find("justice"))
+    arg = RAW.parent / "argument_features.csv"
+    return load_cases(_find("case"), arg), load_votes(_find("justice"))
