@@ -18,6 +18,7 @@ import time
 import urllib.request
 
 RAW = pathlib.Path("data/raw")
+CACHE = pathlib.Path("data/cache")
 UA = {"User-Agent": "cases-forecaster (https://github.com/anotherwolf7129/Cases)"}
 
 
@@ -44,8 +45,16 @@ def save_oyez(term):
         if not href:
             continue
         detail = json.loads(get(href))
-        docket = c.get("docket_number", "unknown").replace(" ", "_")
+        docket = c.get("docket_number", "unknown").strip().replace(" ", "_")
         (out / f"{docket}.json").write_text(json.dumps(detail, indent=1))
+        # argument transcripts go to an uncommitted cache; only derived counts are kept
+        cache = CACHE / f"oyez_{term}"
+        cache.mkdir(parents=True, exist_ok=True)
+        (cache / f"{docket}.json").write_text(json.dumps(detail))
+        for i, a in enumerate(detail.get("oral_argument_audio") or []):
+            if a and a.get("href"):
+                (cache / f"{docket}-t{i + 1:02d}.json").write_bytes(get(a["href"]))
+                time.sleep(0.5)
         time.sleep(0.5)
     print(f"saved {len(listing)} Oyez cases for term {term}")
 

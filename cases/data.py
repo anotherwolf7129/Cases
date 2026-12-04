@@ -8,7 +8,7 @@ RAW = pathlib.Path(__file__).resolve().parents[1] / "data" / "raw"
 
 
 def _find(kind):
-    hits = sorted(RAW.glob(f"SCDB_*_{kind}Centered_Docket.csv"))
+    hits = sorted(RAW.glob(f"SCDB_*_{kind}Centered_Docket.csv*"))
     if not hits:
         raise SystemExit(
             f"Missing SCDB {kind}-centered docket CSV in {RAW}. "
