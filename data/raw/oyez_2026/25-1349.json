@@ -1,0 +1,51 @@
+{
+ "ID": 63922,
+ "name": "Marschner v. Marschner ",
+ "href": "https://api.oyez.org/cases/2026/25-1349",
+ "view_count": 0,
+ "docket_number": "25-1349",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Roxane M. Marschner",
+ "second_party": "Richard A. Marschner",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1790830800
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55882"
+  }
+ ],
+ "lower_court": {
+  "ID": 55,
+  "name": "North Dakota Supreme Court",
+  "href": "https://api.oyez.org/taxonomy/term/55"
+ },
+ "facts_of_the_case": "<p>The Uniformed Services Former Spouses\u2019 Protection Act permits state courts to divide a veteran\u2019s length-of-service retirement pay in a divorce, but it excludes two categories of payments from division: retirement pay that a veteran waives in order to receive tax-free disability compensation, and retirement pay received because of a disability-related military discharge. Veterans often make that waiver because disability pay is not taxable. The Defense Finance and Accounting Service, which administers military pay, will not process state court orders dividing those excluded amounts.</p>\n<p>Richard and Roxane Marschner divorced in 2016 after Richard completed twenty years of service in the North Dakota Army National Guard. Their settlement agreement awarded Roxane approximately 27.907% of Richard\u2019s military retirement pay. Because the parties anticipated that Richard might later receive disability benefits, their agreement included a provision requiring him to pay Roxane directly if his disability benefits reduced her share, and it defined military retirement broadly to include disability-based pay and any amounts Richard waived to receive disability compensation. In exchange for these terms, Roxane paid Richard over $140,000 up front to equalize the property division. In 2021, Richard was medically discharged with a 60% disability rating and began receiving disability-based retirement pay, most of which he waived to collect Veterans Administration disability compensation. When Roxane applied to the Defense Finance and Accounting Service for her share, she was denied because all of Richard\u2019s pay was disability-based and thus excluded under federal law. Richard also made no direct payments to Roxane.</p>\n<p>Roxane moved the district court to enforce the indemnification provisions of the divorce decree. The district court ruled in her favor, ordered Richard to pay $51,232 in back payments, and required ongoing monthly payments going forward. Richard appealed to the North Dakota Supreme Court, which reversed.</p>\n",
+ "question": "<p>Does federal law bar state courts from enforcing a divorce settlement in which a veteran agreed to compensate his ex-spouse when his later disability benefits reduce her share of his retirement pay?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28175"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether a federal law governing the division of military retirement pay in divorce bars state courts from enforcing a settlement in which a veteran voluntarily agreed to compensate his ex-spouse if his later receipt of disability benefits reduced her share of his retirement pay.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

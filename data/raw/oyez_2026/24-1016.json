@@ -1,0 +1,51 @@
+{
+ "ID": 63916,
+ "name": "RiseandShine Corporation v. PepsiCo, Inc.",
+ "href": "https://api.oyez.org/cases/2026/24-1016",
+ "view_count": 0,
+ "docket_number": "24-1016",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "RiseandShine Corporation, dba Rise Brewing",
+ "second_party": "PepsiCo, Inc.",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1782709200
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55866"
+  }
+ ],
+ "lower_court": {
+  "ID": 7,
+  "name": "United States Court of Appeals for the Second Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/7"
+ },
+ "facts_of_the_case": "<p>Rise Brewing was founded in 2014 and built a national brand selling canned nitro-brewed coffee under registered \u201cRISE\u201d marks, investing roughly $17.5 million in advertising and earning consumer awards including People Magazine's 2019 \u201cBest Canned Coffee.\u201d PepsiCo, which had previously met with Rise Brewing\u2019s founders as a potential acquisition target, chose instead to launch its own canned energy drink in March 2021 under the mark \u201cMTN DEW RISE ENERGY,\u201d displaying the word \u201cRISE\u201d in large capital letters across the upper third of the can\u2014matching the visual format of Rise Brewing\u2019s product. Witness testimony confirmed that consumer confusion between the two products was the \u201cnorm, not the exception,\u201d with customers ordering Rise Brewing\u2019s coffee and receiving PepsiCo\u2019s product instead. Rise Brewing sued PepsiCo for trademark infringement, arguing that PepsiCo\u2019s use of \u201cRISE\u201d created a likelihood of reverse confusion\u2014consumers mistakenly believing Rise Brewing\u2019s coffee was affiliated with or produced by PepsiCo. Central to the litigation was how to assess the strength of the RISE marks, which a court must weigh as part of its likelihood-of-confusion analysis: the district court treated mark strength as a factual matter and found the RISE marks sufficiently strong to favor Rise Brewing, while PepsiCo argued the marks were inherently weak and thus entitled to only minimal protection.</p>\n<p>The district court granted Rise Brewing a preliminary injunction in November 2021, finding the RISE marks\u2019 inherent and acquired strength supported a likelihood of confusion, but the U.S. Court of Appeals for the Second Circuit vacated the injunction in July 2022, holding as a matter of law that the RISE marks were inherently weak. On remand, the district court entered summary judgment for PepsiCo in August 2023, treating itself as bound by the Second Circuit's legal determination on mark strength, and the Second Circuit affirmed that judgment in December 2024, reaffirming that a mark\u2019s inherent strength is a legal question for judges to decide de novo.</p>\n",
+ "question": "<p>Is trademark strength a question of fact, rather than a question of law, in a trademark infringement likelihood-of-confusion analysis?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28169"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether the strength of a trademark is a factual question to be decided by a jury rather than a legal question decided by a judge when courts determine whether a trademark infringer\u2019s use is likely to cause consumer confusion.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

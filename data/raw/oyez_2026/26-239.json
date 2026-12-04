@@ -1,0 +1,51 @@
+{
+ "ID": 63946,
+ "name": "Mullin v. Refugee and Immigrant Center for Education and Legal Services",
+ "href": "https://api.oyez.org/cases/2026/26-239",
+ "view_count": 1,
+ "docket_number": "26-239",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Markwayne Mullin, Secretary of Homeland Security, et al.",
+ "second_party": "Refugee and Immigrant Center for Education and Legal Services, et al.",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1794549600
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55912"
+  }
+ ],
+ "lower_court": {
+  "ID": 16,
+  "name": "United States Court of Appeals for the District of Columbia Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/16"
+ },
+ "facts_of_the_case": "<p>On January 20, 2025, President Trump issued Proclamation No. 10,888, which declared that the situation at the southern border was an invasion and suspended entry for people who cross the border illegally. The proclamation also barred those people from using immigration law provisions that would let them stay in the country, including asylum, and directed officials to repel, return, or remove them. The Department of Homeland Security then issued guidance telling agents that these people may not apply for asylum or for one form of protection from removal, and that officials may return them to their home countries by quick procedures instead of the standard removal procedures. People who show fear of torture can still receive a limited screening.</p>\n<p>The government says the order responds to a border crisis in which millions of people crossed illegally and overwhelmed the immigration system. Thirteen people using pseudonyms and three nonprofit immigrant-aid organizations filed a lawsuit as a proposed class action. They argued that the proclamation and guidance exceed the President\u2019s authority and violate federal immigration law, which lets any person in the United States apply for asylum and sets removal procedures and protections. The government responds that asylum is a discretionary benefit, that the President may deny it to a whole category of people, and that any application from them would be pointless.</p>\n<p>On July 2, 2025, the district court certified a class of everyone who is or will be subject to the proclamation and who is or will be in the United States. The court ruled for the plaintiffs, found the proclamation and guidance unlawful in key respects, and issued an order covering the whole class that bars the government from removing class members without following the asylum statute and the standard removal procedures. A panel of the U.S. Court of Appeals for the District of Columbia Circuit first stayed part of that order. After full briefing and argument, a different panel affirmed the district court\u2019s ruling in a divided decision on April 24, 2026. The D.C. Circuit then denied rehearing by the full court.</p>\n",
+ "question": "<p>Is the President\u2019s 2025 order that blocks people who enter illegally across the southern border from applying for asylum lawful, and does a federal law bar a court from issuing one order covering the entire affected group?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28187"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether the President\u2019s 2025 order, which bars people who cross the southern border illegally from applying for asylum, is lawful, and whether a federal law limiting court orders about removal procedures prevents a lower court from issuing a single order that covers a whole class of people.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

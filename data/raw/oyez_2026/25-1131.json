@@ -1,0 +1,51 @@
+{
+ "ID": 63921,
+ "name": "Missionaries of Saint John the Baptist, Inc. v. Frederic",
+ "href": "https://api.oyez.org/cases/2026/25-1131",
+ "view_count": 0,
+ "docket_number": "25-1131",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Missionaries of Saint John the Baptist, Inc.",
+ "second_party": "Joel Frederic",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1790830800
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55881"
+  }
+ ],
+ "lower_court": {
+  "ID": 38,
+  "name": "Kentucky Supreme Court",
+  "href": "https://api.oyez.org/taxonomy/term/38"
+ },
+ "facts_of_the_case": "<p>Missionaries of Saint John the Baptist, Inc. is a nonprofit Roman Catholic organization that owns a church in Park Hills, Kentucky, a suburb of Cincinnati. The church was built in 1930 and sits in a residential zone, where it operates as a grandfathered nonconforming use. The organization sought to build a grotto honoring the Virgin Mary on a lot it acquired adjacent to the church. The proposed grotto \u2014 approximately 16 feet by 39 feet \u2014 would include a shrine, a plaza, a walking path, and a retaining wall built into the hillside. The organization holds that its faith requires the shrine to stand next to the church, grounded in the reported apparition at Lourdes, France in 1858, in which the Virgin Mary instructed that a chapel be built beside the grotto.</p>\n<p>The Park Hills zoning ordinance allows churches to obtain a conditional-use permit only if they sit on an arterial street \u2014 a main road that carries major traffic flows through the community. Neither the church nor the adjacent lot sits on an arterial street. The ordinance does not impose the same condition on many other property uses, including publicly owned parks, golf courses, country clubs, nursery schools, and libraries. The organization applied to the Park Hills Board of Adjustment for a conditional-use permit and setback variances to build the grotto on the adjacent lot. The Board granted the application over the objections of neighboring residents Joel and Elizabeth Frederic, who raised concerns about traffic.</p>\n<p>The Frederics challenged the Board\u2019s decision in the Kenton County Circuit Court, which ruled in the organization\u2019s favor on state-law grounds. The Court of Appeals of Kentucky reversed, finding the permit unlawful under the arterial-street requirement and rejecting the organization\u2019s argument under federal land-use law. The Supreme Court of Kentucky affirmed.</p>\n",
+ "question": "<p>Does a zoning ordinance that prevents a religious organization from building a religious shrine on its own chosen property impose a burden on religious practice significant enough to trigger federal land-use protections?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28174"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether a zoning ordinance that bars a religious organization from building a shrine on property it owns and selected for that purpose imposes a burden on religious practice significant enough to trigger protections under federal land-use law.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

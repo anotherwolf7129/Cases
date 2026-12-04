@@ -1,0 +1,51 @@
+{
+ "ID": 63905,
+ "name": "Apple Inc. v. Epic Games, Inc.",
+ "href": "https://api.oyez.org/cases/2026/25-1311",
+ "view_count": 0,
+ "docket_number": "25-1311",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Apple Inc.",
+ "second_party": "Epic Games, Inc.",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1782795600
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55855"
+  }
+ ],
+ "lower_court": {
+  "ID": 5,
+  "name": "United States Court of Appeals for the Ninth Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/5"
+ },
+ "facts_of_the_case": "<p>Apple created the iPhone, iOS, and the App Store\u2014a two-sided marketplace connecting millions of app developers with consumers worldwide. To compensate Apple for its platform, Apple charges developers a commission of 15\u201330% on digital goods purchased through its In-App Purchase (IAP) system. Apple also maintained anti-steering provisions that blocked developers from directing users to cheaper purchasing options outside the App Store. Epic Games, one of the world\u2019s largest mobile game developers and distributor of its own competing app marketplace, challenged these rules. In 2020, Epic filed suit alleging Apple's anti-steering provisions violated California\u2019s Unfair Competition Law (UCL) by preventing consumers from learning about lower-priced alternatives. After a bench trial, the district court agreed on the UCL claim and issued a 75-word permanent injunction barring Apple from prohibiting developers from including buttons, external links, or other calls to action directing users to alternative purchasing mechanisms. The injunction said nothing about commissions.</p>\n<p>After the Supreme Court declined to hear Apple\u2019s appeal in January 2024, Apple implemented what it called a compliance program. Rather than simply allowing unfettered link-outs, Apple imposed a 27% commission on all external link-out purchases\u2014a rate Apple\u2019s own internal analysis showed would make link-outs economically unviable for virtually every developer\u2014and paired that commission with a set of restrictions designed to maximize user friction: invisible \u201cplain button\u201d styles, five rigid link templates, a full-screen \u201cscare screen\u201d warning users they were leaving the App Store, static URLs that required users to manually log in, and a ban on placing external links anywhere near the purchase flow. Internal documents revealed Apple deliberately modeled the precise amount of friction needed to ensure developers would abandon link-outs entirely, and that Apple chose the most anticompetitive options available at every decision point. Epic moved to enforce the injunction through a civil contempt proceeding, arguing Apple had violated the injunction's goals even though the injunction\u2019s text never addressed commissions.</p>\n<p>After multi-day evidentiary hearings, the district court held Apple in civil contempt, finding Apple had violated the \u201cspirit\u201d of the injunction by imposing a prohibitive commission and friction-inducing restrictions. Apple appealed, and the U.S. Court of Appeals for the Ninth Circuit affirmed the contempt finding, holding under circuit precedent that \u201cparties may be held in contempt for violating the spirit of an injunction\u201d even where the injunction\u2019s text does not address the conduct at issue; the Ninth Circuit denied rehearing en banc.</p>\n",
+ "question": "<p>May a court hold a party in civil contempt for violating the \u201cspirit\u201d of an injunction that does not explicitly address the conduct at issue, or must a contempt finding rest on an order that clearly and unambiguously prohibits the precise conduct in question?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28158"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether a court may hold a party in civil contempt based on a violation of an injunction\u2019s \u201cspirit\u201d when the injunction does not explicitly address the conduct at issue, or whether a court must base a contempt finding on an order that clearly and unambiguously prohibits the specific conduct in question.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

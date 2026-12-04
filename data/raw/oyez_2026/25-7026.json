@@ -1,0 +1,51 @@
+{
+ "ID": 63930,
+ "name": "Berry v. United States",
+ "href": "https://api.oyez.org/cases/2026/25-7026",
+ "view_count": 1,
+ "docket_number": "25-7026",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Corey Duran Berry",
+ "second_party": "United States of America",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1791867600
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55892"
+  }
+ ],
+ "lower_court": {
+  "ID": 15,
+  "name": "United States Court of Appeals for the Eleventh Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/15"
+ },
+ "facts_of_the_case": "<p>In 2013, a federal grand jury in the Southern District of Florida charged Corey Duran Berry with attempted carjacking, completed carjacking, and related firearm offenses. He pleaded guilty to three counts and received a total sentence of 218 months in prison, including a mandatory consecutive 84 months for brandishing a firearm during a crime of violence.</p>\n<p>Years later, after the Supreme Court issued decisions that cast doubt on whether his offense could support the firearm conviction, Berry obtained authorization to file a second motion in federal district court challenging that conviction. The district court denied the motion, applying Eleventh Circuit precedent that required Berry to prove it was more likely than not that his conviction rested solely on a legal theory the Supreme Court had since struck down as unconstitutional. Courts in several other circuits apply a less demanding standard to the same type of claim. Berry then sought permission from the U.S. Court of Appeals for the Eleventh Circuit to appeal the denial, arguing that the disagreement among circuits showed his claim was genuinely open to debate. Federal law requires prisoners to obtain that permission \u2014 called a certificate of appealability \u2014 before they can appeal a denied habeas petition. The Eleventh Circuit has its own precedent holding that it will not grant such permission when a claim is barred by the circuit\u2019s binding prior rulings, even if courts in other circuits have ruled differently on the same issue.</p>\n<p>The district court denied Berry\u2019s motion and declined to grant him permission to appeal, and a single judge of the Eleventh Circuit also denied permission to appeal; that court\u2019s local rules barred Berry from seeking full-court reconsideration of that denial.</p>\n",
+ "question": "<p>When a federal appeals court\u2019s own prior rulings foreclose a prisoner\u2019s argument but courts in other circuits have sided with the prisoner on that same legal issue, must the appeals court grant the prisoner permission to appeal?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28179"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether a prisoner must be granted permission to appeal a denied habeas petition when the legal issue they want to raise is settled against them by their own circuit\u2019s precedent but has been decided in their favor by courts in other circuits.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

@@ -1,0 +1,51 @@
+{
+ "ID": 63941,
+ "name": "Goldman Sachs Bank USA v. Brown",
+ "href": "https://api.oyez.org/cases/2026/25-1408",
+ "view_count": 1,
+ "docket_number": "25-1408",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Goldman Sachs Bank USA, dba Marcus by Goldman Sachs",
+ "second_party": "Rhea Ann Brown",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1793944800
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55906"
+  }
+ ],
+ "lower_court": {
+  "ID": 9,
+  "name": "United States Court of Appeals for the Fourth Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/9"
+ },
+ "facts_of_the_case": "<p>Goldman Sachs Bank USA issues Apple Card credit card accounts. In late 2020, Rhea Ann Brown and Gregory Kevin Maze each opened an Apple Card account and agreed to a customer agreement that required individual arbitration of any claim arising from their relationship with the bank. The parties agree that both signed this arbitration provision validly and that it covers the claims in this case.</p>\n<p>Brown filed for Chapter 13 bankruptcy in June 2023, and Maze filed for Chapter 7 bankruptcy in November 2023. Both listed their Apple Card debts. When a person files for bankruptcy, a federal law called the automatic stay generally bars creditors from trying to collect old debts. Brown and Maze alleged that Goldman Sachs deliberately kept sending them payment demands and making collection calls for several months after they filed. By the time they sued, a bankruptcy court had approved Brown\u2019s repayment plan, which did not count on any money from a lawsuit, and Maze\u2019s case had ended with his debts discharged and the case closed.</p>\n<p>In March 2024, Brown and Maze filed a lawsuit against Goldman Sachs in the U.S. Bankruptcy Court for the Western District of Virginia. They sought money damages and attorney\u2019s fees under a provision of the Bankruptcy Code that lets people recover for willful violations of the stay, and they sought to represent a class of other consumer debtors. Goldman Sachs asked the bankruptcy court to send the claims to arbitration and pause the lawsuit. The bankruptcy court denied the request, and the U.S. District Court for the Western District of Virginia affirmed. The U.S. Court of Appeals for the Fourth Circuit also affirmed in a divided decision on March 18, 2026, with one judge dissenting.</p>\n",
+ "question": "<p>Can a bankruptcy court refuse to enforce a valid arbitration agreement when a debtor sues a creditor for collecting debt in violation of the bankruptcy stay?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28184"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether a bankruptcy court may refuse to send a debtor\u2019s lawsuit against a creditor for illegally collecting debt during bankruptcy to arbitration, despite a valid arbitration agreement.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}
