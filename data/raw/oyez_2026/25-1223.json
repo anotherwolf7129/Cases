@@ -1,0 +1,51 @@
+{
+ "ID": 63914,
+ "name": "Montoya Palacios v. Liggins",
+ "href": "https://api.oyez.org/cases/2026/25-1223",
+ "view_count": 0,
+ "docket_number": "25-1223",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Kevin Isaac Montoya Palacios",
+ "second_party": "Vernon Liggins",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1782709200
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55864"
+  }
+ ],
+ "lower_court": {
+  "ID": 9,
+  "name": "United States Court of Appeals for the Fourth Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/9"
+ },
+ "facts_of_the_case": "<p>Kevin Isaac Montoya Palacios, a citizen of El Salvador, entered the United States in April 2016 and was placed in removal proceedings. On September 11, 2023, an immigration judge ordered him removed to El Salvador but simultaneously granted him protection barring his removal to El Salvador under the Convention Against Torture. Following that order, Montoya Palacios was released from custody and placed under government supervision, which he says he complied with for years by reporting regularly to immigration authorities.</p>\n<p>On December 8, 2025, Montoya Palacios attended a scheduled check-in with Immigration and Customs Enforcement in Baltimore. Officers revoked his supervised release and served him with notice of their intent to remove him to Mexico rather than El Salvador. Officers conducted an informal interview that day, but Montoya Palacios declined to make a statement. He was transferred to a detention facility in Hopkinsville, Kentucky. Montoya Palacios argues that the procedures ICE followed gave him no real chance to raise fears about conditions in Mexico before the government sought to deport him there; the government argues that it provided all legally required process.</p>\n<p>Montoya Palacios filed a habeas corpus petition in the U.S. District Court for the District of Maryland. The district court dismissed his third-country removal claim without prejudice, and the U.S. Court of Appeals for the Fourth Circuit affirmed.</p>\n",
+ "question": "<p>Before removing a noncitizen to a third country, must the government give that person a chance to raise fears of persecution or harm in that country?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28167"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether the government must give a noncitizen who has been protected from removal to their home country a meaningful opportunity to raise fears of harm in a third country before deporting them there.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

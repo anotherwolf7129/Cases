@@ -1,0 +1,51 @@
+{
+ "ID": 63932,
+ "name": "Department of Justice v. McNutt",
+ "href": "https://api.oyez.org/cases/2026/26-204",
+ "view_count": 1,
+ "docket_number": "26-204",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Department of Justice",
+ "second_party": "Scott McNutt",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1792386000
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55894"
+  }
+ ],
+ "lower_court": {
+  "ID": 10,
+  "name": "United States Court of Appeals for the Fifth Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/10"
+ },
+ "facts_of_the_case": "<p>Congress has taxed the production of distilled spirits since the Founding era. In 1866 and 1868, after reports of widespread tax evasion, Congress added rules about where people may distill spirits. Today, federal law bars distilling in a dwelling house or in a shed, yard, or enclosed area connected to a dwelling house. A person who violates the ban faces a fine of up to $10,000, up to five years in prison, or both. People may distill spirits legally only at licensed, inspected distilleries.</p>\n<p>Scott McNutt, Rick Morris, John Prince III, and Thomas Cowdrey III want to distill spirits at home as a hobby. They belong to the Hobby Distillers Association, a Texas-based group that advocates for legalizing home distilling. In 2014, the Alcohol and Tobacco Tax and Trade Bureau sent McNutt a letter warning that unlawful distilling is a crime. In November 2023, the men\u2019s lawyer asked the Bureau whether they could get permits to distill at home. The Bureau said it would not consider such a request because home distilling is illegal.</p>\n<p>The men and the association sued the Department of Justice and the Bureau in the U.S. District Court for the Northern District of Texas. They argued the ban goes beyond Congress\u2019s constitutional powers, and they asked the court to block enforcement against them. The district court dismissed three of the men for lack of standing, ruled for McNutt and the association, and issued an injunction. The U.S. Court of Appeals for the Fifth Circuit reversed the dismissal, ruled that all of the men could sue, affirmed the injunction as modified, and denied rehearing by the full court.</p>\n",
+ "question": "<p>Does Congress\u2019s power to tax, together with its power to pass laws needed to carry that power out, allow it to ban distilling spirits in a home or in a shed or yard connected to a home?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28181"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether Congress may, as part of its power to tax, ban the distilling of spirits in homes and in sheds or yards connected to homes.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

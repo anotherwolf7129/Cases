@@ -1,0 +1,51 @@
+{
+ "ID": 63923,
+ "name": "Rhoney v. Barbosa da Cunha",
+ "href": "https://api.oyez.org/cases/2026/26-104",
+ "view_count": 0,
+ "docket_number": "26-104",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Philip L. Rhoney",
+ "second_party": "Ricardo Aparecido Barbosa da Cunha",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1790830800
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55883"
+  }
+ ],
+ "lower_court": {
+  "ID": 7,
+  "name": "United States Court of Appeals for the Second Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/7"
+ },
+ "facts_of_the_case": "<p>Ricardo Aparecido Barbosa Da Cunha, a Brazilian national, entered the United States without authorization more than two decades ago and has lived here ever since, never having been formally admitted by immigration officials. Federal immigration law establishes two different frameworks for detaining noncitizens during removal proceedings. One provision, 8 U.S.C. \u00a7 1225(b)(2)(A), mandates detention without any opportunity for a bond hearing for noncitizens who are \u201capplicants for admission\u201d and are \u201cseeking admission\u201d to the United States. A separate provision, 8 U.S.C. \u00a7 1226, allows detention with an opportunity for a bond hearing for noncitizens already present in the country. A third provision, \u00a7 1225(a)(1), directs that any noncitizen present in the United States who has not been formally admitted \u201cshall be deemed\u201d an applicant for admission for purposes of the immigration laws.</p>\n<p>When immigration authorities detained Barbosa Da Cunha and began removal proceedings against him, he requested a bond hearing. An immigration judge denied that request.</p>\n<p>Barbosa Da Cunha then filed a petition for a writ of habeas corpus in the U.S. District Court for the Western District of New York, which granted the petition and ordered the government to conduct a bond hearing within ten days or release him. The U.S. Court of Appeals for the Second Circuit affirmed, and the full court denied rehearing en banc.</p>\n",
+ "question": "<p>Does the federal law requiring mandatory detention for noncitizens \u201cseeking admission\u201d apply to people who entered the United States illegally years ago and have remained here without formal admission?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28176"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether a federal law requiring mandatory detention without a bond hearing for noncitizens who are \u201cseeking admission\u201d applies to people who entered the United States unlawfully years ago and have lived here ever since without ever being formally admitted.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

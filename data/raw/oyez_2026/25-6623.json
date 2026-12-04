@@ -1,0 +1,51 @@
+{
+ "ID": 63911,
+ "name": "Kian v. Florida",
+ "href": "https://api.oyez.org/cases/2026/25-6623",
+ "view_count": 0,
+ "docket_number": "25-6623",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Hamed Kian",
+ "second_party": "State of Florida",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1781499600
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55861"
+  }
+ ],
+ "lower_court": {
+  "ID": 76,
+  "name": "State appellate court",
+  "href": "https://api.oyez.org/courts/state_appellate_court"
+ },
+ "facts_of_the_case": "<p>Florida charged Hamed Kian with five counts of practicing chiropractic medicine with a suspended license\u2014a serious felony under Florida law. Under Florida statute, only capital cases require a 12-person jury; all other criminal cases require just six jurors. Consistent with that law, a six-person jury tried Kian and convicted him on all five counts. The trial court sentenced him to a year and a day in prison on three counts, to run concurrently, followed by five years of probation on the remaining two counts, to run consecutively to each other. Kian argued that trying him before a six-person jury violated his Sixth Amendment right to a 12-person jury for a serious criminal charge.</p>\n<p>Kian appealed to the Fourth District Court of Appeal of Florida, which affirmed his convictions and sentences without a written opinion on October 16, 2025. Because the Florida Supreme Court lacks jurisdiction to review district court decisions issued without a written opinion, Kian petitioned the U.S. Supreme Court directly.</p>\n",
+ "question": "<p>Do the Sixth and Fourteenth Amendments guarantee a defendant charged with a serious felony the right to a 12-person jury trial?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28164"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether the Sixth and Fourteenth Amendments guarantee a defendant charged with a serious felony the right to a 12-person jury trial.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

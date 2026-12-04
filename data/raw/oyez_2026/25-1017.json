@@ -1,0 +1,51 @@
+{
+ "ID": 63915,
+ "name": "Republican National Committee v. Mi Familia Vota",
+ "href": "https://api.oyez.org/cases/2026/25-1017",
+ "view_count": 0,
+ "docket_number": "25-1017",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Republican National Committee",
+ "second_party": "Mi Familia Vota",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1782709200
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55865"
+  }
+ ],
+ "lower_court": {
+  "ID": 5,
+  "name": "United States Court of Appeals for the Ninth Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/5"
+ },
+ "facts_of_the_case": "<p>Arizona has required U.S. citizenship as a qualification to vote since statehood in 1912. In 2004, Arizona voters passed Proposition 200, which required voter-registration applicants to provide satisfactory documentary proof of citizenship. That requirement reached the Supreme Court in Arizona v. Inter Tribal Council of Arizona (2013), where the Court held the National Voter Registration Act (NVRA) preempted Arizona\u2019s demand that proof of citizenship accompany the federal voter-registration form, but the Court simultaneously recognized that state-developed registration forms may require information the federal form does not, including proof of citizenship.</p>\n<p>Seizing on that opening, Arizona\u2019s legislature enacted H.B. 2492 and H.B. 2243 in 2022, which required applicants using the state registration form to submit documentary proof of citizenship (such as a birth certificate, passport, or driver\u2019s license) and directed county recorders to reject state forms lacking that documentation. The 2022 laws also required county recorders to periodically cross-check citizenship databases and cancel the registrations of any individuals confirmed to be non-citizens. A separate wrinkle arose from a 2018 consent decree (the LULAC decree) in which a prior Arizona Secretary of State and the Maricopa County Recorder had agreed, without any finding of a federal violation, to register state-form applicants lacking proof of citizenship as either full-ballot or federal-only voters depending on whether citizenship could be confirmed through motor vehicle records.</p>\n<p>The district court retained jurisdiction over the LULAC decree only until December 31, 2020, and the decree bound only those two officials. Eight groups of plaintiffs\u2014including the Democratic National Committee, the Arizona Democratic Party, the federal government, and several nonprofit organizations\u2014filed consolidated pre-enforcement challenges to Arizona\u2019s 2022 laws in the U.S. District Court for the District of Arizona, arguing the laws violated the NVRA, the LULAC consent decree, the Civil Rights Act, and the Equal Protection Clause; the Republican National Committee intervened as a defendant. The district court ruled largely for plaintiffs, enjoining Arizona\u2019s proof-of-citizenship requirement for state-form applicants (relying on the LULAC consent decree) and holding that the NVRA\u2019s 90-day quiet period barred Arizona from systematically canceling noncitizen registrations within 90 days of a federal election.</p>\n<p>The RNC and Arizona legislative leaders appealed to the U.S. Court of Appeals for the Ninth Circuit, which affirmed the district court\u2019s injunction in a divided panel opinion issued February 25, 2025, and denied rehearing en banc on September 22, 2025; the Supreme Court had previously granted a partial emergency stay allowing Arizona to enforce its proof-of-citizenship requirement for state-form applicants during the pendency of the litigation.</p>\n",
+ "question": "<p>Does the National Voter Registration Act or a federal consent decree prohibit Arizona from requiring voter-registration applicants to provide documentary proof of U.S. citizenship, and does the National Voter Registration Act prohibit Arizona from canceling the registrations of non-citizens within 90 days of a federal election?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28168"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether the National Voter Registration Act or a federal consent decree prohibits Arizona from requiring voter-registration applicants to provide documentary proof of U.S. citizenship, and whether the National Voter Registration Act prohibits Arizona from canceling the registrations of non-citizens within 90 days of a federal election.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

@@ -1,0 +1,51 @@
+{
+ "ID": 63945,
+ "name": "Robinhood Markets, Inc. v. Sodha",
+ "href": "https://api.oyez.org/cases/2026/25-944",
+ "view_count": 1,
+ "docket_number": "25-944",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Robinhood Markets, Inc., et al.",
+ "second_party": "Vinod Sodha, et al.",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1794549600
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55911"
+  }
+ ],
+ "lower_court": {
+  "ID": 5,
+  "name": "United States Court of Appeals for the Ninth Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/5"
+ },
+ "facts_of_the_case": "<p>Robinhood Markets, Inc. runs an online platform where ordinary investors trade stocks and cryptocurrencies. In early 2021, heavy trading in \u201cmeme stocks\u201d such as GameStop and in the cryptocurrency Dogecoin sharply raised Robinhood\u2019s revenue. That trading slowed during the second quarter of 2021, which ended June 30.</p>\n<p>On July 30, 2021, Robinhood sold shares to the public for the first time at $38 per share. Its offering documents included the financial results that federal rules require, including results through the first quarter of 2021. The documents did not include final second-quarter results, which were not yet due, or complete data for the third quarter, which had just begun. The documents warned that recent growth did not predict future performance and that some key measures were expected to decline. They also estimated second-quarter revenue and said third-quarter revenue would likely be lower. Robinhood reported second-quarter results on August 18, 2021, and third-quarter results on October 26, 2021. Third-quarter revenue fell 35 percent from the second quarter, and Robinhood\u2019s stock price dropped.</p>\n<p>In December 2021, investors who bought shares in the offering filed a class action in the U.S. District Court for the Northern District of California against Robinhood, its officers and directors, and the underwriters of the offering. They claimed the offering documents violated Section 11 of the Securities Act of 1933 because they left out more detailed second- and third-quarter data, including declines in key performance measures and cryptocurrency trading. The district court dismissed the complaint. A divided panel of the U.S. Court of Appeals for the Ninth Circuit vacated that dismissal and sent the case back to the district court, and the Ninth Circuit later denied rehearing by the full court.</p>\n",
+ "question": "<p>Can a company be held liable for omitting important mid-quarter financial results from its stock offering documents without first asking whether the omission made a specific statement in those documents misleading?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28186"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether a company can be held liable for leaving unfinished mid-quarter financial results out of its stock offering documents just because investors would consider those results important, without also asking whether the omission made a specific statement in the documents misleading.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

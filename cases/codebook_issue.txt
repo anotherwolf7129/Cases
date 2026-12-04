@@ -1,0 +1,278 @@
+10010: involuntary confession
+10020: habeas corpus
+10030: plea bargaining
+10040: retroactivity of new rights
+10050: search and seizure (general)
+10060: search and seizure, vehicles
+10070: search and seizure, Crime Control Act
+10080: contempt of court or Congress
+10090: self-incrimination (general)
+10100: Miranda warnings
+10110: self-incrimination, immunity from prosecution
+10120: right to counsel
+10130: cruel and unusual punishment, death penalty
+10140: cruel and unusual punishment, non-death penalty
+10150: line-up
+10160: discovery and inspection (criminal)
+10170: double jeopardy
+10180: ex post facto (state)
+10190: extra-legal jury influences, miscellaneous
+10200: extra-legal jury influences, prejudicial statements or evidence
+10210: extra-legal jury influences, outside contact with jurors
+10220: extra-legal jury influences, jury instructions
+10230: extra-legal jury influences, voir dire
+10240: extra-legal jury influences, prison garb or appearance
+10250: extra-legal jury influences, jurors and death penalty
+10260: extra-legal jury influences, pretrial publicity
+10270: confrontation
+10280: subconstitutional fair procedure, confession of error
+10290: subconstitutional fair procedure, conspiracy
+10300: subconstitutional fair procedure, entrapment
+10310: subconstitutional fair procedure, exhaustion of remedies
+10320: subconstitutional fair procedure, fugitive from justice
+10330: subconstitutional fair procedure, evidence
+10340: subconstitutional fair procedure, stay of execution
+10350: subconstitutional fair procedure, timeliness
+10360: subconstitutional fair procedure, miscellaneous
+10370: Federal Rules of Criminal Procedure
+10380: criminal statute construction, assault
+10390: criminal statute construction, bank robbery
+10400: criminal statute construction, conspiracy
+10410: criminal statute construction, escape from custody
+10420: criminal statute construction, false statements
+10430: criminal statute construction, financial
+10440: criminal statute construction, firearms
+10450: criminal statute construction, fraud
+10460: criminal statute construction, gambling
+10470: criminal statute construction, Hobbs Act
+10480: criminal statute construction, immigration
+10490: criminal statute construction, internal revenue
+10500: criminal statute construction, Mann Act
+10510: criminal statute construction, narcotics and alcohol
+10520: criminal statute construction, obstruction of justice
+10530: criminal statute construction, perjury
+10540: criminal statute construction, Travel Act
+10550: criminal statute construction, war crimes
+10560: criminal statute construction, sentencing guidelines
+10570: criminal statute construction, miscellaneous
+10580: jury trial right
+10590: speedy trial
+10600: miscellaneous criminal procedure
+20010: voting
+20020: Voting Rights Act
+20030: ballot access
+20040: desegregation (general)
+20050: school desegregation
+20060: employment discrimination (non-gender)
+20070: affirmative action
+20075: slavery or indenture
+20080: sit-in demonstrations
+20090: reapportionment (other than VRA plans)
+20100: debtors' rights
+20110: deportation
+20120: employability of aliens
+20130: sex discrimination (non-employment)
+20140: sex discrimination in employment
+20150: Indians (general)
+20160: Indians, state jurisdiction over
+20170: juveniles
+20180: poverty law, constitutional
+20190: poverty law, statutory welfare benefits
+20200: rights of illegitimate children
+20210: disability rights
+20220: residency requirements
+20230: military, draftee or inductee
+20240: military, active duty
+20250: military, veteran
+20260: immigration, permanent residence
+20270: immigration, citizenship
+20280: immigration, loss of citizenship or denaturalization
+20290: immigration, access to public education
+20300: immigration, welfare benefits
+20310: immigration, miscellaneous
+20320: indigents, appointment of counsel
+20330: indigents, inadequate representation by counsel
+20340: indigents, payment of fine
+20350: indigents, costs or filing fees
+20360: indigents, Supreme Court docketing fee
+20370: indigents, transcript
+20380: indigents, psychiatrist assistance
+20390: indigents, miscellaneous
+20400: liability under civil rights acts
+20410: miscellaneous civil rights
+30010: First Amendment, miscellaneous
+30020: commercial speech
+30030: libel, defamation
+30040: libel, privacy (false light)
+30050: legislative investigations, internal security
+30060: internal security legislation
+30070: loyalty oath or non-Communist affidavit
+30080: loyalty oath, bar applicants
+30090: loyalty oath, government employees
+30100: loyalty oath, political party
+30110: loyalty oath, teachers
+30120: security risks, benefit denial or dismissal
+30130: conscientious objectors
+30140: campaign spending
+30150: protest demonstrations
+30160: free exercise of religion
+30170: establishment of religion
+30180: parochiaid
+30190: obscenity, state
+30200: obscenity, federal
+40010: due process, miscellaneous
+40020: due process, hearing or notice
+40030: due process, hearing for government employees
+40040: due process, prisoners' and defendants' rights
+40050: due process, impartial decision maker
+40060: due process, jurisdiction over nonresidents
+40070: takings clause
+50010: privacy
+50020: abortion, including contraceptives
+50030: right to die
+50040: Freedom of Information Act and related laws
+60010: attorneys' and officials' fees, compensation, or licenses
+60020: commercial speech, attorneys
+60030: bar admission, disbarment, attorney discipline
+60040: Supreme Court bar admission or disbarment
+70010: arbitration, labor-management
+70020: union antitrust
+70030: union or closed shop
+70040: Fair Labor Standards Act
+70050: Occupational Safety and Health Act
+70060: union-union member dispute
+70070: labor-management, bargaining
+70080: labor-management, employee discharge
+70090: labor-management, union literature distribution
+70100: labor-management, representative election
+70110: labor-management, antistrike injunction
+70120: labor-management, jurisdictional dispute
+70130: labor-management, right to organize
+70140: labor-management, picketing
+70150: labor-management, secondary activity
+70160: labor-management, no-strike clause
+70170: labor-management, union representatives
+70180: labor-management, union trust funds
+70190: labor-management, working conditions
+70200: labor-management, miscellaneous dispute
+70210: miscellaneous union
+80010: antitrust
+80020: mergers
+80030: bankruptcy
+80040: sufficiency of evidence, injury or death compensation
+80050: election of remedies
+80060: liability, governmental
+80070: liability, miscellaneous
+80080: liability, punitive damages
+80090: ERISA
+80100: state or local government tax
+80105: state and territorial land claims
+80110: state or local regulation of business
+80120: securities regulation
+80130: natural resources, environmental protection
+80140: governmental corruption or regulation
+80150: zoning
+80160: arbitration, non-labor
+80170: consumer protection
+80180: patents
+80190: copyrights
+80200: trademarks
+80210: patentability of computer processes
+80220: transportation regulation, railroad
+80230: transportation regulation, boat
+80240: transportation regulation, truck or motor carrier
+80250: transportation regulation, pipeline
+80260: transportation regulation, airline
+80270: public utilities, electric power
+80280: public utilities, nuclear power
+80290: public utilities, oil producer
+80300: public utilities, gas producer
+80310: public utilities, gas pipeline
+80320: public utilities, radio and television
+80330: public utilities, cable television
+80340: public utilities, telephone or telegraph
+80350: miscellaneous economic regulation
+90010: comity, civil rights
+90020: comity, criminal procedure
+90030: comity, First Amendment
+90040: comity, habeas corpus
+90050: comity, military
+90060: comity, obscenity
+90070: comity, privacy
+90080: comity, miscellaneous
+90090: comity, removal cases and foreign tribunals
+90100: assessment of costs or damages
+90110: Federal Rules of Civil Procedure
+90120: judicial review of agency actions
+90130: mootness
+90140: venue
+90150: no merits, writ improvidently granted
+90160: no merits, no substantial federal question
+90170: no merits, want of jurisdiction
+90180: no merits, adequate non-federal grounds
+90190: no merits, remand to determine basis of decision
+90200: no merits, miscellaneous
+90210: standing, adversary parties
+90220: standing, direct injury
+90230: standing, legal injury
+90240: standing, personal injury
+90250: standing, justiciable question
+90260: standing, live dispute
+90270: standing, parens patriae
+90280: standing, statutory
+90290: private or implied cause of action
+90300: standing, taxpayer's suit
+90310: standing, miscellaneous
+90320: jurisdiction of federal district or territorial courts
+90330: jurisdiction of federal courts of appeals
+90340: Supreme Court jurisdiction over federal appeals
+90350: Supreme Court jurisdiction over state high court appeals
+90360: jurisdiction of Court of Claims
+90370: Supreme Court original jurisdiction
+90380: review of non-final order
+90390: change in state law
+90400: federal question jurisdiction
+90410: ancillary or pendent jurisdiction
+90420: extraordinary relief
+90430: certification
+90440: resolution of circuit or court conflict
+90450: objection to reason for denial of certiorari or appeal
+90460: collateral estoppel or res judicata
+90470: interpleader
+90480: untimely filing
+90490: Act of State doctrine
+90500: judicial administration, miscellaneous
+90510: Supreme Court certiorari, writ of error, or appeals jurisdiction
+90520: diversity jurisdiction
+100010: federal-state ownership dispute
+100020: federal pre-emption of state court jurisdiction
+100030: federal pre-emption of state legislation
+100040: Submerged Lands Act
+100050: national supremacy, commodities
+100060: national supremacy, intergovernmental tax immunity
+100070: national supremacy, marital and family relationships
+100080: national supremacy, natural resources
+100090: national supremacy, air or water pollution
+100100: national supremacy, public utilities
+100110: national supremacy, state tax
+100120: national supremacy, miscellaneous
+100130: miscellaneous federalism
+110010: boundary dispute between states
+110020: non-real property dispute between states
+110030: miscellaneous interstate conflict
+110033: incorporation of foreign territories
+120010: federal taxation (Internal Revenue Code)
+120020: federal taxation of gifts and business expenses
+120030: priority of federal fiscal claims
+120040: miscellaneous federal taxation
+130010: legislative veto
+130015: executive authority vis-a-vis Congress or states
+130020: miscellaneous
+140010: real property
+140020: personal property
+140030: contracts
+140040: evidence
+140050: civil procedure
+140060: torts
+140070: wills and trusts
+140080: commercial transactions

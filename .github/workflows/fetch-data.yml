@@ -1,0 +1,38 @@
+name: Fetch data and score
+
+# Downloads Oyez data for the current term, records outcomes of decided
+# forecast cases, and commits the result.
+# Runs on demand, weekly during the term, and when the fetch script changes.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+  push:
+    paths:
+      - scripts/fetch_data.py
+      - scripts/build_argument_features.py
+      - cases/argument.py
+      - .github/workflows/fetch-data.yml
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/fetch_data.py --term 2026
+      - run: python scripts/build_argument_features.py data/cache/oyez_2026
+      - run: python scripts/score.py --term 2026
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw data/argument_features.csv
+          if [ -d predictions ]; then git add predictions; fi
+          git diff --cached --quiet || git commit -m "Update Oyez data and scores"
+          git push

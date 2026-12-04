@@ -1,0 +1,53 @@
+{
+ "ID": 63919,
+ "name": "Department of Homeland Security v. D. V. D.",
+ "href": "https://api.oyez.org/cases/2026/26-426",
+ "view_count": 0,
+ "docket_number": "26-426 ",
+ "additional_docket_numbers": [
+  "26A406"
+ ],
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Department of Homeland Security",
+ "second_party": "D. V. D.",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1790658000
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55879"
+  }
+ ],
+ "lower_court": {
+  "ID": 6,
+  "name": "United States Court of Appeals for the First Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/6"
+ },
+ "facts_of_the_case": "<p>When the government issues a final removal order against a noncitizen, that order designates a specific country to which the person will be removed. Beginning in early 2025, the Department of Homeland Security began sending noncitizens with final removal orders to countries never mentioned in those orders \u2014 what the parties call third-country removals. In February 2025, U.S. Immigration and Customs Enforcement issued an internal directive instructing officers to identify noncitizens who had received protection from removal to a specific country and to assess whether those individuals could instead be sent elsewhere. One named plaintiff, O.C.G., had been granted protection from removal to Guatemala, his country of citizenship; under the new policy, DHS removed him to Mexico, from which Mexico then deported him back to Guatemala.</p>\n<p>In March 2025, four noncitizens with final removal orders filed a class action alleging that DHS was conducting third-country removals without providing effective notice of the intended destination or a meaningful chance to argue that they faced a risk of persecution or torture there. DHS responded by issuing a written policy document in March 2025, later supplemented by a memorandum in July 2025 \u2014 together called the Guidance. Under the Guidance, when a receiving country has given diplomatic assurances that removed noncitizens will not be persecuted or tortured, DHS may proceed with a third-country removal without providing any notice. When no such assurances exist, the Guidance calls for notifying the noncitizen of the intended destination and allows them to affirmatively state a fear before removal \u2014 generally within 24 hours or less \u2014 but does not require officers to ask whether the person has any such fear. The district court certified a class of all noncitizens with final removal orders who were removed or would be removed on or after February 18, 2025, to a country not previously identified in their removal proceedings.</p>\n<p>The U.S. District Court for the District of Massachusetts entered final judgment for the class and set aside the Guidance. The U.S. Court of Appeals for the First Circuit affirmed in part and vacated in part.</p>\n",
+ "question": "<p>Does federal immigration law require the government to notify noncitizens and give them an opportunity to assert fear of persecution or torture before removing them to a country not named in their removal orders?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28172"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether federal immigration law requires the government to give noncitizens notice and a meaningful opportunity to raise claims of feared persecution or torture before removing them to a country not identified in their removal orders.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

@@ -1,0 +1,129 @@
+1: Attorney General of the United States
+2: state board or department of education
+3: city or local government
+4: state commission, board, or authority
+5: county government
+6: court or judicial district
+7: state department or agency
+8: government employee or job applicant
+13: retired or former government employee
+16: judge
+17: state legislature
+18: local governmental unit
+19: government official
+20: state or U.S. supreme court
+21: local school district or board of education
+24: foreign nation
+25: state or local taxpayer
+26: state college or university
+27: United States
+28: State
+100: person accused of crime
+102: agent, fiduciary, trustee, or executor
+104: airline
+106: alien or person facing denaturalization
+110: arrested person or pretrial detainee
+111: attorney or law firm
+112: author or copyright holder
+113: bank or investment company
+114: bankrupt person or business
+119: securities firm
+120: construction company
+122: business or corporation
+123: buyer or purchaser
+126: person convicted of crime
+128: chemical company
+129: child
+130: religious organization or person
+133: computer or software business
+134: consumer
+135: creditor
+137: defendant
+138: debtor
+140: disabled person or benefit claimant
+143: drug manufacturer
+145: employee or job applicant
+146: employee benefit plan or fund
+148: power utility
+150: environmental organization
+151: employer
+152: farmer or farm organization
+159: foreign nongovernmental entity
+170: Indian tribe or member
+171: insurance company
+172: patent or trademark holder
+173: investor
+174: injured person or entity (nonphysical)
+176: government contractor
+177: license or permit holder
+184: manufacturer
+185: business executive or director
+186: military personnel
+190: newspaper or news service
+192: nonprofit organization
+195: property owner or landlord
+198: oil or gas company
+202: parent
+205: telecommunications company
+206: physician or dentist
+207: public interest organization
+208: physically injured person
+211: political candidate, party, or official
+212: indigent or welfare recipient
+213: indigent defendant
+214: private person
+215: prisoner
+216: professional business or person
+217: probationer or parolee
+219: public utility
+220: publisher
+226: journalist
+227: resident
+231: railroad
+232: private school or university
+233: seller or vendor
+237: shareholder
+238: retail business
+239: student
+240: federal taxpayer
+241: tenant
+245: trucking company
+247: union member
+249: union
+250: veteran
+251: voter
+301: Army and Air Force Exchange Service
+303: U.S. Air Force
+304: Department of Agriculture
+306: U.S. Army
+307: Board of Immigration Appeals
+316: Department of Commerce
+323: Drug Enforcement Administration
+324: Department of Defense
+326: Department of the Interior
+327: Department of Justice or Attorney General
+328: Department of State
+332: EEOC
+333: Environmental Protection Agency
+338: Federal Communications Commission
+341: FDIC
+343: Federal Election Commission
+344: FERC
+357: Federal Trade Commission
+363: Department of Health and Human Services
+368: Immigration and Naturalization Service
+369: Internal Revenue Service
+371: Department of Labor
+374: Merit Systems Protection Board
+377: U.S. Navy
+382: National Labor Relations Board
+390: Office of Personnel Management
+394: Patent Office
+405: Securities and Exchange Commission
+406: Social Security Administration
+408: Department of the Treasury
+412: Postal Service
+414: Department of Veterans Affairs
+422: Department of Homeland Security
+501: unidentifiable
+600: international entity

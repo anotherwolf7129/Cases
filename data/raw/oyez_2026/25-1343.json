@@ -1,0 +1,51 @@
+{
+ "ID": 63929,
+ "name": "Blanche v. Ozurumba",
+ "href": "https://api.oyez.org/cases/2026/25-1343",
+ "view_count": 1,
+ "docket_number": "25-1343",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Todd Blanche, Attorney General",
+ "second_party": "Izuchukwu Ozurumba",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1791867600
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55891"
+  }
+ ],
+ "lower_court": {
+  "ID": 9,
+  "name": "United States Court of Appeals for the Fourth Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/9"
+ },
+ "facts_of_the_case": "<p>Izuchukwu Ozurumba is a citizen of Nigeria who was struggling financially in 2022. An acquaintance told him about a cooking job at a rural camp but gave him no details about the employer. When Ozurumba arrived, armed guards patrolled the gates. The camp\u2019s leaders hired him to cook three meals a day for the 15 to 17 bosses of the camp. Ozurumba testified that he could not leave because guards controlled the gates. He eventually learned that the camp belonged to a group called the Unknown Gunmen, which an immigration judge later determined was a terrorist organization. Ozurumba cooked for the camp\u2019s leaders for approximately six months, the last three without pay, before escaping during a supervised errand to town.</p>\n<p>After escaping, Unknown Gunmen members called Ozurumba daily with death threats. In Lagos, four men beat him with sticks and knives and attempted to abduct him. On two other occasions, Unknown Gunmen appeared at his residence or followed him in the street. Fearing he could not survive in Nigeria, Ozurumba used money from the sale of family land to flee, first to Venezuela and then to the United States. He entered at the southern border in July 2023, surrendered to Border Patrol, and applied for asylum.</p>\n<p>An immigration judge found Ozurumba removable and denied his applications for asylum and withholding of removal on the ground that his cooking for the camp\u2019s leaders constituted material support to a terrorist organization. The Board of Immigration Appeals affirmed. The U.S. Court of Appeals for the Fourth Circuit granted Ozurumba\u2019s petition for review, vacated the removal order, and remanded for further proceedings.</p>\n",
+ "question": "<p>Does cooking meals for the leaders of a terrorist organization constitute material support to that organization under federal immigration law\u2019s bar on asylum eligibility?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28178"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether cooking meals for the leaders of a terrorist organization constitutes material support to that organization under federal immigration law, which bars people who provide such support from receiving asylum.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

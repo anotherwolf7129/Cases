@@ -1,0 +1,1706 @@
+{
+ "cases": {
+  "25-170": {
+   "docket": "25-170",
+   "name": "Suncor Energy v. Boulder County",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.724,
+   "confidence": "moderate",
+   "backtest": {
+    "rate": 0.714,
+    "n": 290
+   },
+   "petitioner": "Suncor Energy (U.S.A.) Inc.",
+   "respondent": "County Commissioners of Boulder County",
+   "from_court": "state supreme court",
+   "ruling_below": "affirmed",
+   "issue": "federal pre-emption of state legislation",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "us_amicus",
+     "favors": "petitioner",
+     "weight": 0.17,
+     "text": "The United States argued as amicus supporting the petitioner. Since 2000, the side the Solicitor General supports has usually won."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "petitioner",
+     "weight": 0.118,
+     "text": "At oral argument, as many justices aimed their questions mostly at one side as at the other."
+    },
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "respondent",
+     "weight": -0.109,
+     "text": "The lower court ruled in a conservative direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that fits the ruling below (in Federalism cases)."
+    },
+    {
+     "factor": "petgroup_pet_rate",
+     "favors": "petitioner",
+     "weight": 0.09,
+     "text": "Petitioner type (business): such petitioners won 71% in the 10 terms before 2026."
+    },
+    {
+     "factor": "issue_pet_rate",
+     "favors": "petitioner",
+     "weight": 0.089,
+     "text": "Issue \"federal pre-emption of state legislation\": petitioners won 65% of 172 earlier decided cases on it (smoothed)."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Entergy Louisiana, Inc. v. Louisiana Public Service Commission Et Al.",
+     "term": 2002,
+     "cite": "539 U.S. 39",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "federal pre-emption of state legislation",
+     "link": "https://www.courtlistener.com/c/U.S./539/39/"
+    },
+    {
+     "name": "Virginia Uranium v. Warren",
+     "term": 2018,
+     "cite": "",
+     "winner": "respondent",
+     "votes": "6-3",
+     "issue": "federal pre-emption of state legislation",
+     "link": "https://www.courtlistener.com/?q=VIRGINIA%20URANIUM%20v.%20WARREN&type=o&court=scotus"
+    },
+    {
+     "name": "Coventry Health Care Of Missouri v. Nevils",
+     "term": 2016,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "8-0",
+     "issue": "federal pre-emption of state legislation",
+     "link": "https://www.courtlistener.com/?q=COVENTRY%20HEALTH%20CARE%20OF%20MISSOURI%20v.%20NEVILS&type=o&court=scotus"
+    },
+    {
+     "name": "National Meat Association, Petitioner v. Kamala D. Harris, Attorney General Of California, Et Al.",
+     "term": 2011,
+     "cite": "565 U.S. 452",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "federal pre-emption of state legislation",
+     "link": "https://www.courtlistener.com/c/U.S./565/452/"
+    },
+    {
+     "name": "Chamber Of Commerce Of The United States Of America, Et Al., Petitioners v. Michael B. Whiting Et Al",
+     "term": 2010,
+     "cite": "563 U.S. 582",
+     "winner": "respondent",
+     "votes": "5-3",
+     "issue": "federal pre-emption of state legislation",
+     "link": "https://www.courtlistener.com/c/U.S./563/582/"
+    }
+   ],
+   "similar_summary": "Petitioners won 3 of the 5 most similar decided cases.",
+   "coding_notes": "Colorado Supreme Court let state-law climate claims proceed (anti-preemption is coded conservative as in Virginia Uranium v. Warren)"
+  },
+  "25-352": {
+   "docket": "25-352",
+   "name": "Younge v. Fulton County District Attorney's Office",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.532,
+   "confidence": "low",
+   "backtest": {
+    "rate": 0.489,
+    "n": 225
+   },
+   "petitioner": "Jasmine Younge",
+   "respondent": "Fulton Judicial Circuit DA's Office",
+   "from_court": "Eleventh Circuit",
+   "ruling_below": "affirmed",
+   "issue": "sex discrimination in employment",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "respondent",
+     "weight": -0.23,
+     "text": "The lower court ruled in a conservative direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that fits the ruling below (in Civil Rights cases)."
+    },
+    {
+     "factor": "arg_word_diff",
+     "favors": "respondent",
+     "weight": -0.181,
+     "text": "At oral argument, 54% of the justices' words came during the petitioner's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "source_grp",
+     "favors": "respondent",
+     "weight": -0.112,
+     "text": "The case comes from the Eleventh Circuit."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "respondent",
+     "weight": -0.102,
+     "text": "At oral argument, on net 3 justices aimed more of their questioning (per minute) at the petitioner's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "issue_pet_rate",
+     "favors": "petitioner",
+     "weight": 0.087,
+     "text": "Issue \"sex discrimination in employment\": petitioners won 65% of 48 earlier decided cases on it (smoothed)."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Bostock v. Clayton County, Georgia",
+     "term": 2019,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/?q=BOSTOCK%20v.%20CLAYTON%20COUNTY%2C%20GEORGIA&type=o&court=scotus"
+    },
+    {
+     "name": "Vicky S. Crawford v. Metropolitan Government Of Nashville And Davidson County, Tennessee",
+     "term": 2008,
+     "cite": "555 U.S. 271",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/c/U.S./555/271/"
+    },
+    {
+     "name": "Muldrow v. City Of St. Louis, Missouri",
+     "term": 2023,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/?q=MULDROW%20v.%20CITY%20OF%20ST.%20LOUIS%2C%20MISSOURI&type=o&court=scotus"
+    },
+    {
+     "name": "Lilly M. Ledbetter v. The Goodyear Tire & Rubber Company, Inc.",
+     "term": 2006,
+     "cite": "550 U.S. 618",
+     "winner": "respondent",
+     "votes": "5-4",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/c/U.S./550/618/"
+    },
+    {
+     "name": "Beth Ann Faragher v. City Of Boca Raton",
+     "term": 1997,
+     "cite": "524 U.S. 775",
+     "winner": "petitioner",
+     "votes": "7-2",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/c/U.S./524/775/"
+    }
+   ],
+   "similar_summary": "Petitioners won 4 of the 5 most similar decided cases.",
+   "coding_notes": "Eleventh Circuit affirmed summary judgment for employer on an unpleaded defense"
+  },
+  "25-579": {
+   "docket": "25-579",
+   "name": "Department of the Air Force v. Prutehi Guahan",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.707,
+   "confidence": "moderate",
+   "backtest": {
+    "rate": 0.714,
+    "n": 290
+   },
+   "petitioner": "Department of the Air Force",
+   "respondent": "Prutehi Guahan",
+   "from_court": "Ninth Circuit",
+   "ruling_below": "reversed and remanded",
+   "issue": "natural resources, environmental protection",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "arg_word_diff",
+     "favors": "respondent",
+     "weight": -0.196,
+     "text": "At oral argument, 55% of the justices' words came during the petitioner's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "source_grp",
+     "favors": "petitioner",
+     "weight": 0.189,
+     "text": "The case comes from the Ninth Circuit."
+    },
+    {
+     "factor": "resp_group",
+     "favors": "petitioner",
+     "weight": 0.157,
+     "text": "The respondent is an organization."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "respondent",
+     "weight": -0.156,
+     "text": "At oral argument, on net 3 justices aimed more of their questioning (per minute) at the petitioner's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "issue_pet_rate",
+     "favors": "petitioner",
+     "weight": 0.135,
+     "text": "Issue \"natural resources, environmental protection\": petitioners won 75% of 168 earlier decided cases on it (smoothed)."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Donald C. Winter, Secretary Of The Nav., Et Al. v. Natural Resources Defense Council, Inc., Et Al.",
+     "term": 2008,
+     "cite": "555 U.S. 7",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "natural resources, environmental protection",
+     "link": "https://www.courtlistener.com/c/U.S./555/7/"
+    },
+    {
+     "name": "National Association Of Home Builders, Et Al. v. Defenders Of Wildlife Et Al.",
+     "term": 2006,
+     "cite": "551 U.S. 644",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "natural resources, environmental protection",
+     "link": "https://www.courtlistener.com/c/U.S./551/644/"
+    },
+    {
+     "name": "Environmental Protection Agency v. Defenders Of Wildlife Et Al.",
+     "term": 2006,
+     "cite": "551 U.S. 644",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "natural resources, environmental protection",
+     "link": "https://www.courtlistener.com/c/U.S./551/644/"
+    },
+    {
+     "name": "F. Dale Robertson, Chief, United States Forest Service, Et. Al. v. Seattle Audubon Society Et Al.",
+     "term": 1991,
+     "cite": "503 U.S. 429",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "natural resources, environmental protection",
+     "link": "https://www.courtlistener.com/c/U.S./503/429/"
+    },
+    {
+     "name": "U.S. Forest Service v. Cowpasture River Preservation Association",
+     "term": 2019,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "7-2",
+     "issue": "natural resources, environmental protection",
+     "link": "https://www.courtlistener.com/?q=U.S.%20FOREST%20SERVICE%20v.%20COWPASTURE%20RIVER%20PRESERVATION%20ASSOCIATION&type=o&court=scotus"
+    }
+   ],
+   "similar_summary": "Petitioners won 5 of the 5 most similar decided cases.",
+   "coding_notes": "Ninth Circuit reversed dismissal of NEPA claim"
+  },
+  "25-581": {
+   "docket": "25-581",
+   "name": "St. Mary Catholic Parish v. Roy",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.716,
+   "confidence": "moderate",
+   "backtest": {
+    "rate": 0.714,
+    "n": 290
+   },
+   "petitioner": "St. Mary Catholic Parish",
+   "respondent": "Lisa Roy, Colorado Dept. of Early Childhood",
+   "from_court": "Tenth Circuit",
+   "ruling_below": "affirmed",
+   "issue": "free exercise of religion",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "petitioner",
+     "weight": 0.19,
+     "text": "At oral argument, on net 1 justice aimed more of their questioning (per minute) at the respondent's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "arg_word_diff",
+     "favors": "respondent",
+     "weight": -0.162,
+     "text": "At oral argument, 53% of the justices' words came during the petitioner's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "us_amicus",
+     "favors": "petitioner",
+     "weight": 0.162,
+     "text": "The United States argued as amicus supporting the petitioner. Since 2000, the side the Solicitor General supports has usually won."
+    },
+    {
+     "factor": "source_grp",
+     "favors": "respondent",
+     "weight": -0.156,
+     "text": "The case comes from the Tenth Circuit."
+    },
+    {
+     "factor": "issue_pet_rate",
+     "favors": "petitioner",
+     "weight": 0.13,
+     "text": "Issue \"free exercise of religion\": petitioners won 78% of 50 earlier decided cases on it (smoothed)."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Mahmoud v. Taylor",
+     "term": 2024,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "free exercise of religion",
+     "link": "https://www.courtlistener.com/?q=MAHMOUD%20v.%20TAYLOR&type=o&court=scotus"
+    },
+    {
+     "name": "Little Sisters Of The Poor Home For The Aged, Denver, Colorado v. Burwell",
+     "term": 2015,
+     "cite": "578 U.S. 403",
+     "winner": "petitioner",
+     "votes": "8-0",
+     "issue": "free exercise of religion",
+     "link": "https://www.courtlistener.com/c/U.S./578/403/"
+    },
+    {
+     "name": "Christian Legal Society Chapter Of The University Of California, Hastings College Of The Law, Aka Hastings Christian Fellowship v. Leo P. Martinez Et Al.",
+     "term": 2009,
+     "cite": "561 U.S. 661",
+     "winner": "respondent",
+     "votes": "5-4",
+     "issue": "free exercise of religion",
+     "link": "https://www.courtlistener.com/c/U.S./561/661/"
+    },
+    {
+     "name": "Alberto R. Gonzales, Attorney General, Et Al. v. O Centro Espirita Beneficente Uniao Do Vegetal Et Al.",
+     "term": 2005,
+     "cite": "546 U.S. 418",
+     "winner": "respondent",
+     "votes": "8-0",
+     "issue": "free exercise of religion",
+     "link": "https://www.courtlistener.com/c/U.S./546/418/"
+    },
+    {
+     "name": "Watchtower Bible And Tract Society Of New York, Inc., Et Al. v. Village Of Stratton Et Al.",
+     "term": 2001,
+     "cite": "536 U.S. 150",
+     "winner": "petitioner",
+     "votes": "8-1",
+     "issue": "free exercise of religion",
+     "link": "https://www.courtlistener.com/c/U.S./536/150/"
+    }
+   ],
+   "similar_summary": "Petitioners won 3 of the 5 most similar decided cases.",
+   "coding_notes": "Tenth Circuit upheld nondiscrimination rule against free exercise challenge (direction coded like Fulton and Mahmoud)"
+  },
+  "25-735": {
+   "docket": "25-735",
+   "name": "Johnson v. United States Congress",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.76,
+   "confidence": "higher",
+   "backtest": {
+    "rate": 0.789,
+    "n": 540
+   },
+   "petitioner": "Floyd D. Johnson",
+   "respondent": "United States Congress",
+   "from_court": "Eleventh Circuit",
+   "ruling_below": "vacated and remanded",
+   "issue": "jurisdiction of federal district or territorial courts",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "petitioner",
+     "weight": 0.247,
+     "text": "At oral argument, on net 3 justices aimed more of their questioning (per minute) at the respondent's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "arg_word_diff",
+     "favors": "petitioner",
+     "weight": 0.211,
+     "text": "At oral argument, 54% of the justices' words came during the respondent's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "lc_disp",
+     "favors": "petitioner",
+     "weight": 0.179,
+     "text": "The court below vacated and remanded."
+    },
+    {
+     "factor": "resp_group",
+     "favors": "respondent",
+     "weight": -0.174,
+     "text": "The respondent is the federal government."
+    },
+    {
+     "factor": "us_party",
+     "favors": "respondent",
+     "weight": -0.151,
+     "text": "The federal government is the respondent."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Bouarfa v. Mayorkas",
+     "term": 2024,
+     "cite": "604 U.S. 6",
+     "winner": "respondent",
+     "votes": "9-0",
+     "issue": "jurisdiction of federal district or territorial courts",
+     "link": "https://www.courtlistener.com/c/U.S./604/6/"
+    },
+    {
+     "name": "Smith v. Berryhill",
+     "term": 2018,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "jurisdiction of federal district or territorial courts",
+     "link": "https://www.courtlistener.com/?q=SMITH%20v.%20BERRYHILL&type=o&court=scotus"
+    },
+    {
+     "name": "Patchak v. Zinke",
+     "term": 2017,
+     "cite": "",
+     "winner": "respondent",
+     "votes": "6-3",
+     "issue": "jurisdiction of federal district or territorial courts",
+     "link": "https://www.courtlistener.com/?q=PATCHAK%20v.%20ZINKE&type=o&court=scotus"
+    },
+    {
+     "name": "T. M. v. University Of Maryland Medical System Corp.",
+     "term": 2025,
+     "cite": "",
+     "winner": "respondent",
+     "votes": "5-4",
+     "issue": "jurisdiction of federal district or territorial courts",
+     "link": "https://www.courtlistener.com/?q=T.%20M.%20v.%20UNIVERSITY%20OF%20MARYLAND%20MEDICAL%20SYSTEM%20CORP.&type=o&court=scotus"
+    },
+    {
+     "name": "Waetzig v. Halliburton Energy Services",
+     "term": 2024,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "jurisdiction of federal district or territorial courts",
+     "link": "https://www.courtlistener.com/?q=WAETZIG%20v.%20HALLIBURTON%20ENERGY%20SERVICES&type=o&court=scotus"
+    }
+   ],
+   "similar_summary": "Petitioners won 2 of the 5 most similar decided cases.",
+   "coding_notes": "Eleventh Circuit vacated and ordered dismissal for lack of jurisdiction"
+  },
+  "25-966": {
+   "docket": "25-966",
+   "name": "Department of Labor v. Sun Valley Orchards",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.785,
+   "confidence": "higher",
+   "backtest": {
+    "rate": 0.789,
+    "n": 540
+   },
+   "petitioner": "Department of Labor",
+   "respondent": "Sun Valley Orchards, LLC",
+   "from_court": "Third Circuit",
+   "ruling_below": "reversed",
+   "issue": "miscellaneous economic regulation",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "arg_word_diff",
+     "favors": "petitioner",
+     "weight": 0.338,
+     "text": "At oral argument, 57% of the justices' words came during the respondent's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "petitioner",
+     "weight": 0.247,
+     "text": "At oral argument, on net 3 justices aimed more of their questioning (per minute) at the respondent's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "respondent",
+     "weight": -0.194,
+     "text": "The lower court ruled in a conservative direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that fits the ruling below (in Economic Activity cases)."
+    },
+    {
+     "factor": "issue_pet_rate",
+     "favors": "petitioner",
+     "weight": 0.157,
+     "text": "Issue \"miscellaneous economic regulation\": petitioners won 75% of 22 earlier decided cases on it (smoothed)."
+    },
+    {
+     "factor": "source_grp",
+     "favors": "respondent",
+     "weight": -0.145,
+     "text": "The case comes from the Third Circuit."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Becerra v. Empire Health Foundation",
+     "term": 2021,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "miscellaneous economic regulation",
+     "link": "https://www.courtlistener.com/?q=BECERRA%20v.%20EMPIRE%20HEALTH%20FOUNDATION&type=o&court=scotus"
+    },
+    {
+     "name": "Kennedy v. Braidwood Management",
+     "term": 2024,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "miscellaneous economic regulation",
+     "link": "https://www.courtlistener.com/?q=KENNEDY%20v.%20BRAIDWOOD%20MANAGEMENT&type=o&court=scotus"
+    },
+    {
+     "name": "Becerra v. Louisiana",
+     "term": 2021,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "miscellaneous economic regulation",
+     "link": "https://www.courtlistener.com/?q=BECERRA%20v.%20LOUISIANA&type=o&court=scotus"
+    },
+    {
+     "name": "Marietta Memorial Hospital Employee Health Benefit Plan v. Davita",
+     "term": 2021,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "7-2",
+     "issue": "miscellaneous economic regulation",
+     "link": "https://www.courtlistener.com/?q=MARIETTA%20MEMORIAL%20HOSPITAL%20EMPLOYEE%20HEALTH%20BENEFIT%20PLAN%20v.%20DAVITA&type=o&court=scotus"
+    },
+    {
+     "name": "Biden v. Missouri",
+     "term": 2021,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "miscellaneous economic regulation",
+     "link": "https://www.courtlistener.com/?q=BIDEN%20v.%20MISSOURI&type=o&court=scotus"
+    }
+   ],
+   "similar_summary": "Petitioners won 5 of the 5 most similar decided cases.",
+   "coding_notes": "Third Circuit reversed and held agency cannot adjudicate the claims in-house (direction coded like SEC v. Jarkesy)"
+  },
+  "25-5343": {
+   "docket": "25-5343",
+   "name": "Beaird v. United States",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "respondent",
+   "p_petitioner": 0.491,
+   "confidence": "low",
+   "backtest": {
+    "rate": 0.489,
+    "n": 225
+   },
+   "petitioner": "Kendrick Jarrell Beaird",
+   "respondent": "United States",
+   "from_court": "Fifth Circuit",
+   "ruling_below": "affirmed",
+   "issue": "criminal statute construction, sentencing guidelines",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "us_party",
+     "favors": "respondent",
+     "weight": -0.186,
+     "text": "The federal government is the respondent."
+    },
+    {
+     "factor": "resp_group",
+     "favors": "respondent",
+     "weight": -0.15,
+     "text": "The respondent is the federal government."
+    },
+    {
+     "factor": "arg_word_diff",
+     "favors": "respondent",
+     "weight": -0.144,
+     "text": "At oral argument, 54% of the justices' words came during the petitioner's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "respondent",
+     "weight": -0.129,
+     "text": "At oral argument, on net 3 justices aimed more of their questioning (per minute) at the petitioner's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "term",
+     "favors": "petitioner",
+     "weight": 0.12,
+     "text": "The long-run baseline: how often petitioners have won in the decades before the 2026 term."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Hewitt v. United States",
+     "term": 2024,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "criminal statute construction, sentencing guidelines",
+     "link": "https://www.courtlistener.com/?q=HEWITT%20v.%20UNITED%20STATES&type=o&court=scotus"
+    },
+    {
+     "name": "Duffey v. United States",
+     "term": 2024,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "criminal statute construction, sentencing guidelines",
+     "link": "https://www.courtlistener.com/?q=DUFFEY%20v.%20UNITED%20STATES&type=o&court=scotus"
+    },
+    {
+     "name": "Rosales-Mireles v. United States",
+     "term": 2017,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "7-2",
+     "issue": "criminal statute construction, sentencing guidelines",
+     "link": "https://www.courtlistener.com/?q=ROSALES-MIRELES%20v.%20UNITED%20STATES&type=o&court=scotus"
+    },
+    {
+     "name": "Molina\u00e2\u0080\u0093Martinez v. United States",
+     "term": 2015,
+     "cite": "578 U.S. 189",
+     "winner": "petitioner",
+     "votes": "8-0",
+     "issue": "criminal statute construction, sentencing guidelines",
+     "link": "https://www.courtlistener.com/c/U.S./578/189/"
+    },
+    {
+     "name": "Rutherford v. United States",
+     "term": 2025,
+     "cite": "",
+     "winner": "respondent",
+     "votes": "6-3",
+     "issue": "criminal statute construction, sentencing guidelines",
+     "link": "https://www.courtlistener.com/?q=RUTHERFORD%20v.%20UNITED%20STATES&type=o&court=scotus"
+    }
+   ],
+   "similar_summary": "Petitioners won 4 of the 5 most similar decided cases.",
+   "coding_notes": "Fifth Circuit affirmed guideline enhancement"
+  },
+  "25-183": {
+   "docket": "25-183",
+   "name": "Crowther v. Board of Regents of the University System of Georgia",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "respondent",
+   "p_petitioner": 0.461,
+   "confidence": "low",
+   "backtest": {
+    "rate": 0.489,
+    "n": 225
+   },
+   "petitioner": "Thomas Crowther",
+   "respondent": "Board of Regents of the University System of Georgia",
+   "from_court": "Eleventh Circuit",
+   "ruling_below": "affirmed and reversed (or vacated) in part",
+   "issue": "sex discrimination in employment",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "us_amicus",
+     "favors": "respondent",
+     "weight": -0.725,
+     "text": "The United States argued as amicus supporting the respondent. Since 2000, the side the Solicitor General supports has usually won."
+    },
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "respondent",
+     "weight": -0.188,
+     "text": "The lower court ruled in a conservative direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that fits the ruling below (in Civil Rights cases)."
+    },
+    {
+     "factor": "arg_word_diff",
+     "favors": "petitioner",
+     "weight": 0.113,
+     "text": "At oral argument, 52% of the justices' words came during the respondent's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "source_grp",
+     "favors": "respondent",
+     "weight": -0.109,
+     "text": "The case comes from the Eleventh Circuit."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "respondent",
+     "weight": -0.094,
+     "text": "At oral argument, on net 3 justices aimed more of their questioning (per minute) at the petitioner's side. The side questioned more usually loses."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Bostock v. Clayton County, Georgia",
+     "term": 2019,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/?q=BOSTOCK%20v.%20CLAYTON%20COUNTY%2C%20GEORGIA&type=o&court=scotus"
+    },
+    {
+     "name": "Muldrow v. City Of St. Louis, Missouri",
+     "term": 2023,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/?q=MULDROW%20v.%20CITY%20OF%20ST.%20LOUIS%2C%20MISSOURI&type=o&court=scotus"
+    },
+    {
+     "name": "Lilly M. Ledbetter v. The Goodyear Tire & Rubber Company, Inc.",
+     "term": 2006,
+     "cite": "550 U.S. 618",
+     "winner": "respondent",
+     "votes": "5-4",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/c/U.S./550/618/"
+    },
+    {
+     "name": "Beth Ann Faragher v. City Of Boca Raton",
+     "term": 1997,
+     "cite": "524 U.S. 775",
+     "winner": "petitioner",
+     "votes": "7-2",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/c/U.S./524/775/"
+    },
+    {
+     "name": "Young v. Ups",
+     "term": 2014,
+     "cite": "575 U.S. 206",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "sex discrimination in employment",
+     "link": "https://www.courtlistener.com/c/U.S./575/206/"
+    }
+   ],
+   "similar_summary": "Petitioners won 4 of the 5 most similar decided cases.",
+   "coding_notes": "Eleventh Circuit held Title IX gives employees no private right of action"
+  },
+  "25-5930": {
+   "docket": "25-5930",
+   "name": "Maxwell v. Dinis",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.765,
+   "confidence": "higher",
+   "backtest": {
+    "rate": 0.789,
+    "n": 540
+   },
+   "petitioner": "William Maxwell",
+   "respondent": "Sandra Dinis, Acting Warden",
+   "from_court": "Fifth Circuit",
+   "ruling_below": "affirmed",
+   "issue": "habeas corpus",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "arg_word_diff",
+     "favors": "petitioner",
+     "weight": 0.557,
+     "text": "At oral argument, 65% of the justices' words came during the respondent's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "petitioner",
+     "weight": 0.229,
+     "text": "At oral argument, on net 7 justices aimed more of their questioning (per minute) at the respondent's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "resp_group",
+     "favors": "respondent",
+     "weight": -0.172,
+     "text": "The respondent is the federal government."
+    },
+    {
+     "factor": "us_party",
+     "favors": "respondent",
+     "weight": -0.163,
+     "text": "The federal government is the respondent."
+    },
+    {
+     "factor": "term",
+     "favors": "petitioner",
+     "weight": 0.12,
+     "text": "The long-run baseline: how often petitioners have won in the decades before the 2026 term."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Bowe v. United States",
+     "term": 2025,
+     "cite": "607 U.S. 13",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/c/U.S./607/13/"
+    },
+    {
+     "name": "Rivers v. Guerrero",
+     "term": 2024,
+     "cite": "",
+     "winner": "respondent",
+     "votes": "9-0",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/?q=RIVERS%20v.%20GUERRERO&type=o&court=scotus"
+    },
+    {
+     "name": "Banister v. Davis",
+     "term": 2019,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "7-2",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/?q=BANISTER%20v.%20DAVIS&type=o&court=scotus"
+    },
+    {
+     "name": "Davila v. Davis",
+     "term": 2016,
+     "cite": "",
+     "winner": "respondent",
+     "votes": "5-4",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/?q=DAVILA%20v.%20DAVIS&type=o&court=scotus"
+    },
+    {
+     "name": "Brumfield v. Cain",
+     "term": 2014,
+     "cite": "576 U.S. 305",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/c/U.S./576/305/"
+    }
+   ],
+   "similar_summary": "Petitioners won 3 of the 5 most similar decided cases.",
+   "coding_notes": "Fifth Circuit affirmed dismissal of habeas petition"
+  },
+  "25-1003": {
+   "docket": "25-1003",
+   "name": "Guerrero v. Johnson",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.768,
+   "confidence": "higher",
+   "backtest": {
+    "rate": 0.789,
+    "n": 540
+   },
+   "petitioner": "Eric Guerrero, Texas Dept. of Criminal Justice",
+   "respondent": "Dexter Johnson",
+   "from_court": "Fifth Circuit",
+   "ruling_below": "affirmed",
+   "issue": "habeas corpus",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "arg_word_diff",
+     "favors": "petitioner",
+     "weight": 0.164,
+     "text": "At oral argument, 54% of the justices' words came during the respondent's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "us_amicus",
+     "favors": "petitioner",
+     "weight": 0.162,
+     "text": "The United States argued as amicus supporting the petitioner. Since 2000, the side the Solicitor General supports has usually won."
+    },
+    {
+     "factor": "resp_group",
+     "favors": "petitioner",
+     "weight": 0.146,
+     "text": "The respondent is a criminal defendant or prisoner."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "respondent",
+     "weight": -0.124,
+     "text": "At oral argument, on net 1 justice aimed more of their questioning (per minute) at the petitioner's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "petitioner",
+     "weight": 0.093,
+     "text": "The lower court ruled in a liberal direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that cuts against the ruling below (in Criminal Procedure cases)."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Doug Dretke, Director, Texas Department Of Criminal Justice, Correctional Institutions Division v. Michael Wayne Haley",
+     "term": 2003,
+     "cite": "541 U.S. 386",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/c/U.S./541/386/"
+    },
+    {
+     "name": "Brown v. Davenport",
+     "term": 2021,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/?q=BROWN%20v.%20DAVENPORT&type=o&court=scotus"
+    },
+    {
+     "name": "Shinn v. Ramirez",
+     "term": 2021,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/?q=SHINN%20v.%20RAMIREZ&type=o&court=scotus"
+    },
+    {
+     "name": "Shoop v. Twyford",
+     "term": 2021,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/?q=SHOOP%20v.%20TWYFORD&type=o&court=scotus"
+    },
+    {
+     "name": "Davis v. Ayala",
+     "term": 2014,
+     "cite": "576 U.S. 257",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "habeas corpus",
+     "link": "https://www.courtlistener.com/c/U.S./576/257/"
+    }
+   ],
+   "similar_summary": "Petitioners won 5 of the 5 most similar decided cases.",
+   "coding_notes": "Fifth Circuit allowed successive habeas petition"
+  },
+  "25-159": {
+   "docket": "25-159",
+   "name": "Hoffmann v. WBI Energy Transmission",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.559,
+   "confidence": "low",
+   "backtest": {
+    "rate": 0.587,
+    "n": 281
+   },
+   "petitioner": "Leonard W. Hoffmann",
+   "respondent": "WBI Energy Transmission, Inc.",
+   "from_court": "Eighth Circuit",
+   "ruling_below": "reversed",
+   "issue": "takings clause",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "us_amicus",
+     "favors": "respondent",
+     "weight": -0.703,
+     "text": "The United States argued as amicus supporting the respondent. Since 2000, the side the Solicitor General supports has usually won."
+    },
+    {
+     "factor": "arg_turn_diff",
+     "favors": "petitioner",
+     "weight": 0.18,
+     "text": "At oral argument, the justices interrupted or questioned the petitioner's side more often (77% of justice turns). The side questioned more usually loses."
+    },
+    {
+     "factor": "arg_word_diff",
+     "favors": "respondent",
+     "weight": -0.153,
+     "text": "At oral argument, 76% of the justices' words came during the petitioner's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "resp_group",
+     "favors": "petitioner",
+     "weight": 0.149,
+     "text": "The respondent is a business."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "respondent",
+     "weight": -0.11,
+     "text": "At oral argument, on net 5 justices aimed more of their questioning (per minute) at the petitioner's side. The side questioned more usually loses."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Tyler v. Hennepin County, Minnesota",
+     "term": 2022,
+     "cite": "598 U.S. 631",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "takings clause",
+     "link": "https://www.courtlistener.com/c/U.S./598/631/"
+    },
+    {
+     "name": "Sheetz v. County Of El Dorado, California",
+     "term": 2023,
+     "cite": "601 U.S. 267",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "takings clause",
+     "link": "https://www.courtlistener.com/c/U.S./601/267/"
+    },
+    {
+     "name": "Devillier v. Texas",
+     "term": 2023,
+     "cite": "601 U.S. 285",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "takings clause",
+     "link": "https://www.courtlistener.com/c/U.S./601/285/"
+    },
+    {
+     "name": "Cedar Point Nursery v. Hassid",
+     "term": 2020,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "takings clause",
+     "link": "https://www.courtlistener.com/?q=CEDAR%20POINT%20NURSERY%20v.%20HASSID&type=o&court=scotus"
+    },
+    {
+     "name": "Knick v. Township Of Scott, Pennsylvania",
+     "term": 2018,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "takings clause",
+     "link": "https://www.courtlistener.com/?q=KNICK%20v.%20TOWNSHIP%20OF%20SCOTT%2C%20PENNSYLVANIA&type=o&court=scotus"
+    }
+   ],
+   "similar_summary": "Petitioners won 5 of the 5 most similar decided cases.",
+   "coding_notes": "Eighth Circuit reversed fee award to landowners (ruling against owner coded liberal as in Knick)"
+  },
+  "25-417": {
+   "docket": "25-417",
+   "name": "Nielsen v. Watanabe",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.728,
+   "confidence": "moderate",
+   "backtest": {
+    "rate": 0.714,
+    "n": 290
+   },
+   "petitioner": "Francis Nielsen",
+   "respondent": "Kekai Watanabe",
+   "from_court": "Ninth Circuit",
+   "ruling_below": "reversed",
+   "issue": "liability, governmental",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "source_grp",
+     "favors": "petitioner",
+     "weight": 0.189,
+     "text": "The case comes from the Ninth Circuit."
+    },
+    {
+     "factor": "us_amicus",
+     "favors": "petitioner",
+     "weight": 0.177,
+     "text": "The United States argued as amicus supporting the petitioner. Since 2000, the side the Solicitor General supports has usually won."
+    },
+    {
+     "factor": "resp_group",
+     "favors": "petitioner",
+     "weight": 0.168,
+     "text": "The respondent is a criminal defendant or prisoner."
+    },
+    {
+     "factor": "arg_word_diff",
+     "favors": "respondent",
+     "weight": -0.168,
+     "text": "At oral argument, 52% of the justices' words came during the petitioner's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "petitioner",
+     "weight": 0.133,
+     "text": "The lower court ruled in a liberal direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that cuts against the ruling below (in Economic Activity cases)."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Egbert v. Boule",
+     "term": 2021,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "liability, governmental",
+     "link": "https://www.courtlistener.com/?q=EGBERT%20v.%20BOULE&type=o&court=scotus"
+    },
+    {
+     "name": "District Of Columbia v. Wesby",
+     "term": 2017,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "liability, governmental",
+     "link": "https://www.courtlistener.com/?q=DISTRICT%20OF%20COLUMBIA%20v.%20WESBY&type=o&court=scotus"
+    },
+    {
+     "name": "Esther Hui, Et Al. v. Yanira Castaneda, As Personal Representative Of The Estate Of Francisco Castaneda, Et Al.",
+     "term": 2009,
+     "cite": "559 U.S. 799",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "liability, governmental",
+     "link": "https://www.courtlistener.com/c/U.S./559/799/"
+    },
+    {
+     "name": "David Conn And Carol Najera v. Paul L. Gabbert",
+     "term": 1998,
+     "cite": "526 U.S. 286",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "liability, governmental",
+     "link": "https://www.courtlistener.com/c/U.S./526/286/"
+    },
+    {
+     "name": "County Of Sacramento, Et Al. v. Teri Lewis And Thomas Lewis, Personal Representatives Of The Estate Of Philip Lewis, Deceased",
+     "term": 1997,
+     "cite": "523 U.S. 833",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "liability, governmental",
+     "link": "https://www.courtlistener.com/c/U.S./523/833/"
+    }
+   ],
+   "similar_summary": "Petitioners won 5 of the 5 most similar decided cases.",
+   "coding_notes": "Ninth Circuit revived Bivens claim (coded like Egbert v. Boule)"
+  },
+  "25-238": {
+   "docket": "25-238",
+   "name": "Viramontes v. Cook County",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.739,
+   "confidence": "moderate",
+   "backtest": {
+    "rate": 0.714,
+    "n": 290
+   },
+   "petitioner": "Cutberto Viramontes",
+   "respondent": "Cook County, Illinois",
+   "from_court": "Seventh Circuit",
+   "ruling_below": "affirmed",
+   "issue": "miscellaneous criminal procedure",
+   "argued": false,
+   "reasons": [
+    {
+     "factor": "us_amicus",
+     "favors": "petitioner",
+     "weight": 0.158,
+     "text": "The United States argued as amicus supporting the petitioner. Since 2000, the side the Solicitor General supports has usually won."
+    },
+    {
+     "factor": "issue_pet_rate",
+     "favors": "petitioner",
+     "weight": 0.128,
+     "text": "Issue \"miscellaneous criminal procedure\": petitioners won 74% of 17 earlier decided cases on it (smoothed)."
+    },
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "petitioner",
+     "weight": 0.081,
+     "text": "The lower court ruled in a liberal direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that cuts against the ruling below (in Criminal Procedure cases)."
+    },
+    {
+     "factor": "lc_disp",
+     "favors": "respondent",
+     "weight": -0.07,
+     "text": "The court below affirmed."
+    },
+    {
+     "factor": "issue_area",
+     "favors": "petitioner",
+     "weight": 0.064,
+     "text": "Issue area: Criminal Procedure."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Otis Mcdonald, Et Al. v. City Of Chicago, Illinois, Et Al.",
+     "term": 2009,
+     "cite": "561 U.S. 742",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "miscellaneous criminal procedure",
+     "link": "https://www.courtlistener.com/c/U.S./561/742/"
+    },
+    {
+     "name": "Wolford v. Lopez",
+     "term": 2025,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "miscellaneous criminal procedure",
+     "link": "https://www.courtlistener.com/?q=WOLFORD%20v.%20LOPEZ&type=o&court=scotus"
+    },
+    {
+     "name": "New York State Rifle & Pistol Association Inc. v. Bruen",
+     "term": 2021,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "miscellaneous criminal procedure",
+     "link": "https://www.courtlistener.com/?q=NEW%20YORK%20STATE%20RIFLE%20%26%20PISTOL%20ASSOCIATION%20INC.%20v.%20BRUEN&type=o&court=scotus"
+    },
+    {
+     "name": "Charles B. Miller, Superintendent, Pendleton Correctional Facility, Et Al., v. Richard A. French, Et Al.",
+     "term": 1999,
+     "cite": "530 U.S. 327",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "miscellaneous criminal procedure",
+     "link": "https://www.courtlistener.com/c/U.S./530/327/"
+    },
+    {
+     "name": "United States v. Richard A. French, Et Al.",
+     "term": 1999,
+     "cite": "530 U.S. 327",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "miscellaneous criminal procedure",
+     "link": "https://www.courtlistener.com/c/U.S./530/327/"
+    }
+   ],
+   "similar_summary": "Petitioners won 5 of the 5 most similar decided cases.",
+   "coding_notes": "Seventh Circuit upheld assault weapons ban (coded like NYSRPA v. Bruen)"
+  },
+  "25-842": {
+   "docket": "25-842",
+   "name": "Wassily v. Blanche",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.72,
+   "confidence": "moderate",
+   "backtest": {
+    "rate": 0.714,
+    "n": 290
+   },
+   "petitioner": "Tamer S. Wassily",
+   "respondent": "Todd Blanche, Acting Attorney General",
+   "from_court": "Second Circuit",
+   "ruling_below": "petition denied or appeal dismissed",
+   "issue": "immigration, permanent residence",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "arg_word_diff",
+     "favors": "petitioner",
+     "weight": 0.376,
+     "text": "At oral argument, 56% of the justices' words came during the respondent's time at the lectern. The side the justices talk at more usually loses."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "petitioner",
+     "weight": 0.213,
+     "text": "At oral argument, on net 1 justice aimed more of their questioning (per minute) at the respondent's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "source_grp",
+     "favors": "respondent",
+     "weight": -0.189,
+     "text": "The case comes from the Second Circuit."
+    },
+    {
+     "factor": "resp_group",
+     "favors": "respondent",
+     "weight": -0.171,
+     "text": "The respondent is the federal government."
+    },
+    {
+     "factor": "us_party",
+     "favors": "respondent",
+     "weight": -0.161,
+     "text": "The federal government is the respondent."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Panagis Vartelas, Petitioner v. Eric H. Holder, Jr., Attorney General",
+     "term": 2011,
+     "cite": "566 U.S. 257",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "immigration, permanent residence",
+     "link": "https://www.courtlistener.com/c/U.S./566/257/"
+    },
+    {
+     "name": "Sanchez v. Mayorkas",
+     "term": 2020,
+     "cite": "",
+     "winner": "respondent",
+     "votes": "9-0",
+     "issue": "immigration, permanent residence",
+     "link": "https://www.courtlistener.com/?q=SANCHEZ%20v.%20MAYORKAS&type=o&court=scotus"
+    },
+    {
+     "name": "Blanche v. Lau",
+     "term": 2025,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "immigration, permanent residence",
+     "link": "https://www.courtlistener.com/?q=BLANCHE%20v.%20LAU&type=o&court=scotus"
+    },
+    {
+     "name": "Deboris Calcano-Martinez, Et Al. v. Immigration And Naturalization Service",
+     "term": 2000,
+     "cite": "533 U.S. 348",
+     "winner": "petitioner",
+     "votes": "5-4",
+     "issue": "deportation",
+     "link": "https://www.courtlistener.com/c/U.S./533/348/"
+    },
+    {
+     "name": "Urias-Orellana v. Bondi",
+     "term": 2025,
+     "cite": "607 U.S. 537",
+     "winner": "respondent",
+     "votes": "9-0",
+     "issue": "immigration, miscellaneous",
+     "link": "https://www.courtlistener.com/c/U.S./607/537/"
+    }
+   ],
+   "similar_summary": "Petitioners won 3 of the 5 most similar decided cases.",
+   "coding_notes": "Second Circuit denied petition for review of BIA ruling (coded like Patel v. Garland)"
+  },
+  "25-498": {
+   "docket": "25-498",
+   "name": "Anderson v. Intel Corp. Investment Policy Committee",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "respondent",
+   "p_petitioner": 0.385,
+   "confidence": "low",
+   "backtest": {
+    "rate": 0.645,
+    "n": 344
+   },
+   "petitioner": "Winston R. Anderson",
+   "respondent": "Intel Corporation Investment Policy Committee",
+   "from_court": "Ninth Circuit",
+   "ruling_below": "affirmed",
+   "issue": "ERISA",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "us_amicus",
+     "favors": "respondent",
+     "weight": -0.69,
+     "text": "The United States argued as amicus supporting the respondent. Since 2000, the side the Solicitor General supports has usually won."
+    },
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "respondent",
+     "weight": -0.198,
+     "text": "The lower court ruled in a conservative direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that fits the ruling below (in Economic Activity cases)."
+    },
+    {
+     "factor": "source_grp",
+     "favors": "petitioner",
+     "weight": 0.169,
+     "text": "The case comes from the Ninth Circuit."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "respondent",
+     "weight": -0.135,
+     "text": "At oral argument, on net 3 justices aimed more of their questioning (per minute) at the petitioner's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "arg_word_diff",
+     "favors": "respondent",
+     "weight": -0.13,
+     "text": "At oral argument, 53% of the justices' words came during the petitioner's time at the lectern. The side the justices talk at more usually loses."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Tibble v. Edison International",
+     "term": 2014,
+     "cite": "575 U.S. 523",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "ERISA",
+     "link": "https://www.courtlistener.com/c/U.S./575/523/"
+    },
+    {
+     "name": "Great-West Life & Annuity Insurance Company, Et Al. v. Janette Knudson And Eric Knudson",
+     "term": 2001,
+     "cite": "534 U.S. 204",
+     "winner": "respondent",
+     "votes": "5-4",
+     "issue": "ERISA",
+     "link": "https://www.courtlistener.com/c/U.S./534/204/"
+    },
+    {
+     "name": "Inter-Modal Rail Employees Association, Et Al. v. Atchison, Topeka And Santa Fe Railway Company, Et Al.",
+     "term": 1996,
+     "cite": "520 U.S. 510",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "ERISA",
+     "link": "https://www.courtlistener.com/c/U.S./520/510/"
+    },
+    {
+     "name": "William J. Mertens, Alex W. Bandrowski, James A. Clark, And Russell Franz v. Hewitt Associates",
+     "term": 1992,
+     "cite": "508 U.S. 248",
+     "winner": "respondent",
+     "votes": "5-4",
+     "issue": "ERISA",
+     "link": "https://www.courtlistener.com/c/U.S./508/248/"
+    },
+    {
+     "name": "Cunningham v. Cornell University",
+     "term": 2024,
+     "cite": "",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "ERISA",
+     "link": "https://www.courtlistener.com/?q=CUNNINGHAM%20v.%20CORNELL%20UNIVERSITY&type=o&court=scotus"
+    }
+   ],
+   "similar_summary": "Petitioners won 3 of the 5 most similar decided cases.",
+   "coding_notes": "Ninth Circuit affirmed dismissal of ERISA claim"
+  },
+  "25-459": {
+   "docket": "25-459",
+   "name": "Salazar v. Paramount Global",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.648,
+   "confidence": "low",
+   "backtest": {
+    "rate": 0.645,
+    "n": 344
+   },
+   "petitioner": "Michael Salazar",
+   "respondent": "Paramount Global",
+   "from_court": "Sixth Circuit",
+   "ruling_below": "affirmed",
+   "issue": "consumer protection",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "respondent",
+     "weight": -0.211,
+     "text": "The lower court ruled in a conservative direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that fits the ruling below (in Economic Activity cases)."
+    },
+    {
+     "factor": "resp_group",
+     "favors": "petitioner",
+     "weight": 0.128,
+     "text": "The respondent is a business."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "respondent",
+     "weight": -0.119,
+     "text": "At oral argument, on net 1 justice aimed more of their questioning (per minute) at the petitioner's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "source_grp",
+     "favors": "petitioner",
+     "weight": 0.068,
+     "text": "The case comes from the Sixth Circuit."
+    },
+    {
+     "factor": "petgroup_pet_rate",
+     "favors": "petitioner",
+     "weight": 0.053,
+     "text": "Petitioner type (private individual): such petitioners won 71% in the 10 terms before 2026."
+    }
+   ],
+   "similar": [
+    {
+     "name": "United States Ex Rel. Schutte v. Supervalu Inc.",
+     "term": 2022,
+     "cite": "598 U.S. 739",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "consumer protection",
+     "link": "https://www.courtlistener.com/c/U.S./598/739/"
+    },
+    {
+     "name": "United States Ex Rel. Proctor v. Safeway, Inc.",
+     "term": 2022,
+     "cite": "598 U.S. 739",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "consumer protection",
+     "link": "https://www.courtlistener.com/c/U.S./598/739/"
+    },
+    {
+     "name": "Jesinoski v. Countrywide Home Loans, Inc.",
+     "term": 2014,
+     "cite": "574 U.S. 259",
+     "winner": "petitioner",
+     "votes": "9-0",
+     "issue": "consumer protection",
+     "link": "https://www.courtlistener.com/c/U.S./574/259/"
+    },
+    {
+     "name": "Olivea Marx, Petitioner v. General Revenue Corporation",
+     "term": 2012,
+     "cite": "568 U.S. 371",
+     "winner": "respondent",
+     "votes": "7-2",
+     "issue": "consumer protection",
+     "link": "https://www.courtlistener.com/c/U.S./568/371/"
+    },
+    {
+     "name": "David R. Beach, Et Ux. v. Ocwen Federal Bank",
+     "term": 1997,
+     "cite": "523 U.S. 410",
+     "winner": "respondent",
+     "votes": "9-0",
+     "issue": "consumer protection",
+     "link": "https://www.courtlistener.com/c/U.S./523/410/"
+    }
+   ],
+   "similar_summary": "Petitioners won 3 of the 5 most similar decided cases.",
+   "coding_notes": "Sixth Circuit affirmed dismissal of VPPA claim"
+  },
+  "25-246": {
+   "docket": "25-246",
+   "name": "Jouppi v. Alaska",
+   "predicted_at": "2026-12-04T13:15:37Z",
+   "predicted_winner": "petitioner",
+   "p_petitioner": 0.587,
+   "confidence": "low",
+   "backtest": {
+    "rate": 0.587,
+    "n": 281
+   },
+   "petitioner": "Kenneth J. Jouppi",
+   "respondent": "Alaska",
+   "from_court": "state supreme court",
+   "ruling_below": "reversed",
+   "issue": "cruel and unusual punishment, non-death penalty",
+   "argued": true,
+   "reasons": [
+    {
+     "factor": "bench_area_vs_lower",
+     "favors": "respondent",
+     "weight": -0.16,
+     "text": "The lower court ruled in a conservative direction (SCDB coding). The median justice of this bench voted liberal 44% of the time over the previous 6 terms, a conservative lean that fits the ruling below (in Criminal Procedure cases)."
+    },
+    {
+     "factor": "petgroup_pet_rate",
+     "favors": "respondent",
+     "weight": -0.139,
+     "text": "Petitioner type (criminal defendant or prisoner): such petitioners won 59% in the 10 terms before 2026."
+    },
+    {
+     "factor": "arg_justices_tilt",
+     "favors": "respondent",
+     "weight": -0.122,
+     "text": "At oral argument, on net 1 justice aimed more of their questioning (per minute) at the petitioner's side. The side questioned more usually loses."
+    },
+    {
+     "factor": "issue_pet_rate",
+     "favors": "respondent",
+     "weight": -0.094,
+     "text": "Issue \"cruel and unusual punishment, non-death penalty\": petitioners won 53% of 22 earlier decided cases on it (smoothed)."
+    },
+    {
+     "factor": "arg_word_diff",
+     "favors": "petitioner",
+     "weight": 0.087,
+     "text": "At oral argument, 52% of the justices' words came during the respondent's time at the lectern. The side the justices talk at more usually loses."
+    }
+   ],
+   "similar": [
+    {
+     "name": "Jones v. Mississippi",
+     "term": 2020,
+     "cite": "",
+     "winner": "respondent",
+     "votes": "6-3",
+     "issue": "cruel and unusual punishment, non-death penalty",
+     "link": "https://www.courtlistener.com/?q=JONES%20v.%20MISSISSIPPI&type=o&court=scotus"
+    },
+    {
+     "name": "Joe Harris Sullivan v. Florida",
+     "term": 2009,
+     "cite": "560 U.S. 181",
+     "winner": "respondent",
+     "votes": "9-0",
+     "issue": "cruel and unusual punishment, non-death penalty",
+     "link": "https://www.courtlistener.com/c/U.S./560/181/"
+    },
+    {
+     "name": "Terrance Jamar Graham v. Florida",
+     "term": 2009,
+     "cite": "560 U.S. 48",
+     "winner": "petitioner",
+     "votes": "6-3",
+     "issue": "cruel and unusual punishment, non-death penalty",
+     "link": "https://www.courtlistener.com/c/U.S./560/48/"
+    },
+    {
+     "name": "Gary Albert Ewing v. California",
+     "term": 2002,
+     "cite": "538 U.S. 11",
+     "winner": "respondent",
+     "votes": "5-4",
+     "issue": "cruel and unusual punishment, non-death penalty",
+     "link": "https://www.courtlistener.com/c/U.S./538/11/"
+    },
+    {
+     "name": "Keith J. Hudson v. Jack Mcmillian, Et Al.",
+     "term": 1991,
+     "cite": "503 U.S. 1",
+     "winner": "petitioner",
+     "votes": "7-2",
+     "issue": "cruel and unusual punishment, non-death penalty",
+     "link": "https://www.courtlistener.com/c/U.S./503/1/"
+    }
+   ],
+   "similar_summary": "Petitioners won 2 of the 5 most similar decided cases.",
+   "coding_notes": "Alaska Supreme Court upheld airplane forfeiture"
+  }
+ },
+ "term": 2026,
+ "model_trained_through": 2025,
+ "bench": [
+  "JGRoberts",
+  "CThomas",
+  "SAAlito",
+  "SSotomayor",
+  "EKagan",
+  "NMGorsuch",
+  "BMKavanaugh",
+  "ACBarrett",
+  "KBJackson"
+ ],
+ "code_version": "c13e6b4",
+ "score": {
+  "decided": 0,
+  "correct": 0,
+  "accuracy": null
+ }
+}

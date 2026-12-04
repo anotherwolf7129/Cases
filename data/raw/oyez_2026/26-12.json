@@ -1,0 +1,51 @@
+{
+ "ID": 63931,
+ "name": "Association for Education Fairness v. Montgomery County Board of Education",
+ "href": "https://api.oyez.org/cases/2026/26-12",
+ "view_count": 1,
+ "docket_number": "26-12",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Association for Education Fairness",
+ "second_party": "Montgomery County Board of Education",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1792386000
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55893"
+  }
+ ],
+ "lower_court": {
+  "ID": 9,
+  "name": "United States Court of Appeals for the Fourth Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/9"
+ },
+ "facts_of_the_case": "<p>Montgomery County Public Schools in Maryland runs four competitive magnet middle school programs, two in math, science, and technology and two in humanities, split between the northern and southern parts of the county. For years, the district admitted students based on grades, a cognitive abilities test score, and teacher recommendations. By 2013-14, Asian-American students made up nearly half of the enrollment in the four programs. In 2016, a consulting firm hired by the district reported racial and economic gaps in enrollment and acceptance rates and recommended changing the admissions criteria. During the district\u2019s discussions, some school board members said they wanted the programs to better reflect the county\u2019s student population.</p>\n<p>The district then tested new admissions criteria. One change made it harder for students at high-performing elementary schools to gain admission, and another compared students\u2019 test scores mainly to those of students at similar schools. Asian-American students\u2019 share of invitations dropped at several programs. During the COVID-19 pandemic, the district replaced these criteria with a lottery open to students who scored in the 85th percentile or higher on a test whose percentile cutoffs also varied by school. The Association for Education Fairness, a group of county parents, sued the school board. The group alleges the district adopted these admissions changes to reduce Asian-American students\u2019 chances of admission.</p>\n<p>The U.S. District Court for the District of Maryland first denied the board\u2019s request to dismiss the challenge to the earlier criteria. After the association amended its complaint to challenge the lottery, the district court dismissed the case. The U.S. Court of Appeals for the Fourth Circuit affirmed.</p>\n",
+ "question": "<p>Must parents who claim a school district designed its admissions rules to discriminate by race show that the targeted group\u2019s share of admitted students fell below its share of applicants?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28180"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether parents who claim a school district designed its admissions rules to discriminate by race must show that the rules lowered the targeted group\u2019s share of admitted students below its share of applicants.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}
