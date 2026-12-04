@@ -1,0 +1,22 @@
+# Argued October Term 2026 cases, coded in the SCDB scheme from pre-decision sources only:
+# the Oyez case summary (facts and question presented, written before decision) and the lower court ruling.
+# Codes follow https://scdb.la.psu.edu/online-codebook/ . Direction of the ruling below follows SCDB's rules,
+# checked against how SCDB coded similar decided cases (see notes).
+docket,name,petitioner_name,respondent_name,petitioner,respondent,caseSource,lcDisposition,lcDispositionDirection,issue,issueArea,jurisdiction,notes
+25-170,Suncor Energy v. Boulder County,Suncor Energy (U.S.A.) Inc.,County Commissioners of Boulder County,198,5,300,2,1,100030,10,1,Colorado Supreme Court let state-law climate claims proceed (anti-preemption)
+25-352,Younge v. Fulton County District Attorney's Office,Jasmine Younge,Fulton Judicial Circuit DA's Office,9,18,31,2,1,20140,2,1,Eleventh Circuit affirmed summary judgment for employer on an unpleaded defense
+25-579,Department of the Air Force v. Prutehi Guahan,Department of the Air Force,Prutehi Guahan,303,150,29,4,2,80130,8,1,Ninth Circuit reversed dismissal of NEPA claim
+25-581,St. Mary Catholic Parish v. Roy,St. Mary Catholic Parish,"Lisa Roy, Colorado Dept. of Early Childhood",130,7,30,2,2,30160,3,1,Tenth Circuit upheld nondiscrimination rule against free exercise challenge
+25-735,Johnson v. United States Congress,Floyd D. Johnson,United States Congress,250,27,31,5,1,90320,9,1,Eleventh Circuit vacated and ordered dismissal for lack of jurisdiction
+25-966,Department of Labor v. Sun Valley Orchards,Department of Labor,"Sun Valley Orchards, LLC",371,152,23,3,1,90120,9,1,Third Circuit reversed and held agency cannot adjudicate the claims in-house
+25-5343,Beaird v. United States,Kendrick Jarrell Beaird,United States,126,27,25,2,1,10560,1,1,Fifth Circuit affirmed guideline enhancement
+25-183,Crowther v. Board of Regents of the University System of Georgia,Thomas Crowther,Board of Regents of the University System of Georgia,145,26,31,6,1,20140,2,1,Eleventh Circuit held Title IX gives employees no private right of action
+25-5930,Maxwell v. Dinis,William Maxwell,"Sandra Dinis, Acting Warden",215,336,25,2,1,10020,1,1,Fifth Circuit affirmed dismissal of habeas petition
+25-1003,Guerrero v. Johnson,"Eric Guerrero, Texas Dept. of Criminal Justice",Dexter Johnson,7,126,25,2,2,10020,1,1,Fifth Circuit allowed successive habeas petition
+25-159,Hoffmann v. WBI Energy Transmission,Leonard W. Hoffmann,"WBI Energy Transmission, Inc.",195,209,28,3,2,40070,4,1,Eighth Circuit reversed fee award to landowners
+25-417,Nielsen v. Watanabe,Francis Nielsen,Kekai Watanabe,19,215,29,3,2,20400,2,1,Ninth Circuit revived Bivens claim
+25-238,Viramontes v. Cook County,Cutberto Viramontes,"Cook County, Illinois",214,5,27,2,2,20410,2,1,Seventh Circuit upheld assault weapons ban
+25-842,Wassily v. Blanche,Tamer S. Wassily,"Todd Blanche, Acting Attorney General",106,1,22,9,1,20260,2,1,Second Circuit denied petition for review of BIA ruling
+25-498,Anderson v. Intel Corp. Investment Policy Committee,Winston R. Anderson,Intel Corporation Investment Policy Committee,145,102,29,2,1,80090,8,1,Ninth Circuit affirmed dismissal of ERISA claim
+25-459,Salazar v. Paramount Global,Michael Salazar,Paramount Global,134,122,26,2,1,80170,8,1,Sixth Circuit affirmed dismissal of VPPA claim
+25-246,Jouppi v. Alaska,Kenneth J. Jouppi,Alaska,126,28,300,3,1,10140,1,1,Alaska Supreme Court upheld airplane forfeiture

@@ -1,6 +1,7 @@
-name: Fetch data
+name: Fetch data and score
 
-# Downloads SCDB and Oyez data and commits it to data/raw.
+# Downloads Oyez data for the current term, records outcomes of decided
+# forecast cases, and commits the result.
 # Runs on demand, weekly during the term, and when the fetch script changes.
 on:
   workflow_dispatch:
@@ -23,10 +24,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/fetch_data.py --term 2026
+      - run: python scripts/score.py --term 2026
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/raw
-          git diff --cached --quiet || git commit -m "Update raw data"
+          if [ -d predictions ]; then git add predictions; fi
+          git diff --cached --quiet || git commit -m "Update Oyez data and scores"
           git push
