@@ -8,6 +8,8 @@ Two kinds of reasons:
    links to the opinions, so the reader can see the precedent the pattern rests on.
 """
 
+import re
+
 import numpy as np
 import pandas as pd
 
@@ -17,6 +19,18 @@ from .features import JUSTICE_WINDOW, WINDOW
 
 def _pct(x):
     return f"{100 * x:.0f}%"
+
+
+def _a(group):
+    if group in ("federal government",):
+        return "the " + group
+    return ("an " if group[0] in "aeiou" else "a ") + group
+
+
+def nice_name(name):
+    n = str(name).title().replace(" V. ", " v. ")
+    return re.sub(r"\b(Llc|Inc|Ii|Iii|U\.S\.)\b", lambda m: m.group(0).upper()
+                  if m.group(0) in ("Ii", "Iii") else m.group(0).replace("Llc", "LLC"), n)
 
 
 def factor_sentence(feat, row, stats):
@@ -40,7 +54,7 @@ def factor_sentence(feat, row, stats):
         lean = "liberal" if row["bench_median_lib"] > 0.5 else "conservative"
         area = cb.ISSUE_AREA.get(int(float(row["issue_area"])), "this area")
         scope = f"in {area} cases" if feat == "bench_area_vs_lower" else "overall"
-        agree = "agrees with" if row[feat] > 0 else "leans against"
+        agree = "fits" if row[feat] > 0 else "cuts against"
         return (f"The lower court ruled in a {lc} direction (SCDB coding). The median justice of "
                 f"this bench voted liberal {_pct(row['bench_median_lib'])} of the time over the "
                 f"previous {JUSTICE_WINDOW} terms, a {lean} lean that {agree} the ruling below "
@@ -56,9 +70,9 @@ def factor_sentence(feat, row, stats):
         return (f"The federal government is the {side}." if side
                 else "The federal government is not a party.")
     if feat == "pet_group":
-        return f"Petitioner is a {row['pet_group']}."
+        return f"The petitioner is {_a(row['pet_group'])}."
     if feat == "resp_group":
-        return f"Respondent is a {row['resp_group']}."
+        return f"The respondent is {_a(row['resp_group'])}."
     if feat == "source_grp":
         return f"The case comes from the {row['source_grp']}."
     if feat == "lc_disp":
@@ -86,9 +100,13 @@ def factor_sentence(feat, row, stats):
         share = 50 * (1 + abs(wd))
         if feat == "arg_justices_tilt":
             n = int(abs(row["arg_justices_tilt"]))
+            if n == 0:
+                return ("At oral argument, as many justices aimed their questions mostly at one side "
+                        "as at the other.")
             side = "respondent" if row["arg_justices_tilt"] > 0 else "petitioner"
-            return (f"At oral argument, {n} more justices spoke mostly to the {side}'s lawyers "
-                    f"than to the other side. The side questioned more usually loses.")
+            who = "justice" if n == 1 else "justices"
+            return (f"At oral argument, on net {n} {who} aimed more of their questioning "
+                    f"(per minute) at the {side}'s side. The side questioned more usually loses.")
         if feat == "arg_turn_diff":
             td = row["arg_turn_diff"]
             side = "respondent" if td > 0 else "petitioner"
@@ -98,7 +116,8 @@ def factor_sentence(feat, row, stats):
         return (f"At oral argument, {share:.0f}% of the justices' words came during the {more} "
                 f"time at the lectern. The side the justices talk at more usually loses.")
     if feat == "term":
-        return f"Long-run trend in how often petitioners win, as of the {t} term."
+        return (f"The long-run baseline: how often petitioners have won in the decades before "
+                f"the {t} term.")
     return feat
 
 
@@ -147,7 +166,7 @@ def similar_cases(cases, row, k=5, since=1990):
     for _, r in s.iterrows():
         votes = f"{int(r['majVotes'])}-{int(r['minVotes'])}" if pd.notna(r.get("majVotes")) else ""
         out.append(dict(
-            name=r["caseName"], term=int(r["term"]), cite=r.get("usCite") if pd.notna(r.get("usCite")) else "",
+            name=nice_name(r["caseName"]), term=int(r["term"]), cite=r.get("usCite") if pd.notna(r.get("usCite")) else "",
             winner="petitioner" if r["y"] == 1 else "respondent", votes=votes,
             issue=cb.issue_label(r["issue"]), link=courtlistener_link(r.get("usCite"), r["caseName"]),
         ))
@@ -164,10 +183,10 @@ def similar_summary(sim):
 def confidence_label(p):
     q = max(p, 1 - p)
     if q >= 0.75:
-        return "high"
-    if q >= 0.62:
+        return "higher"
+    if q >= 0.65:
         return "moderate"
-    return "low (close to a coin flip)"
+    return "low"
 
 
 def explain_all(model_contribs, X, cases):

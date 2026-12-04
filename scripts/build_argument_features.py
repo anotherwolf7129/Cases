@@ -33,12 +33,15 @@ def rows_from_dir(d):
         if trans is None:
             trans = [json.loads(t.read_text()) for t in sorted(d.glob(f.stem + "-t*.json"))]
         tot, per_j = argument_features(detail, trans)
+        base = dict(term=detail.get("term"), docket=(detail.get("docket_number") or "").strip(),
+                    name=detail.get("name"), us_amicus=us_amicus(detail))
         if tot is None:
+            # no transcript yet: keep the amicus line-up, which Oyez lists in advance
+            if detail.get("advocates"):
+                yield dict(base, _partial=True)
             continue
         s = summarize(tot, per_j)
-        yield dict(term=detail.get("term"), docket=(detail.get("docket_number") or "").strip(),
-                   name=detail.get("name"), **tot, **{k: round(v, 4) for k, v in s.items()},
-                   us_amicus=us_amicus(detail))
+        yield dict(base, **tot, **{k: round(v, 4) for k, v in s.items()})
 
 
 def main():
@@ -48,7 +51,10 @@ def main():
             rows[(r["term"], r["docket"])] = r
     for d in sys.argv[1:]:
         for r in rows_from_dir(d):
-            rows[(str(r["term"]), r["docket"])] = r
+            k = (str(r["term"]), r["docket"])
+            if r.pop("_partial", False) and rows.get(k, {}).get("arg_word_diff") not in (None, ""):
+                continue  # never replace transcript counts with a partial row
+            rows[k] = r
     fields = ["term", "docket", "name", "pet_turns", "resp_turns", "pet_words", "resp_words",
               "pet_seconds", "resp_seconds",
               "arg_turn_diff", "arg_word_diff", "arg_justices_tilt", "us_amicus"]

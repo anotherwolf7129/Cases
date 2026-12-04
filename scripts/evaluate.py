@@ -77,6 +77,17 @@ def main():
     lines += ["", "Confident picks are forecasts with p(petitioner) of at least 0.80 or at most 0.35."]
     (OUT / "backtest.md").write_text("\n".join(lines) + "\n")
     print(pd.DataFrame(extra).to_string(index=False))
+    # how often forecasts of a given strength were right, 2000 onward (used to label forecasts)
+    e = d[d["term"] >= 2000].copy()
+    e["strength"] = (e["p"] - 0.5).abs() * 2
+    bins = [0, 0.1, 0.2, 0.3, 0.4, 0.5, 1.0]
+    e["bin"] = pd.cut(e["strength"], bins, include_lowest=True)
+    cal = e.groupby("bin", observed=True).apply(
+        lambda g: pd.Series(dict(n=len(g), hit_rate=((g["p"] >= 0.5) == g["y"]).mean())))
+    cal.insert(0, "lo", bins[:-1][:len(cal)])
+    cal.insert(1, "hi", bins[1:][:len(cal)])
+    cal.to_csv(OUT / "calibration.csv", index=False)
+    print(cal)
     print(s.to_string(index=False))
 
 

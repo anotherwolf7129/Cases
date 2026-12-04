@@ -25,7 +25,7 @@ import pandas as pd  # noqa: E402
 from cases import codebook as cb  # noqa: E402
 from cases.data import load_all  # noqa: E402
 from cases.explain import confidence_label, reasons, similar_cases, similar_summary  # noqa: E402
-from cases.features import build, build_pending  # noqa: E402
+from cases.features import attach_arguments, build, build_pending  # noqa: E402
 from cases.model import contributions, fit, predict  # noqa: E402
 
 PRED = pathlib.Path("predictions")
@@ -51,6 +51,7 @@ def main():
 
     pending = pd.read_csv(f"data/pending/OT{term}.csv", comment="#", dtype={"docket": str})
     pending["term"] = term
+    pending = attach_arguments(pending, "data/argument_features.csv")
     last_term = votes["term"].max()
     bench = list(votes[votes["term"] == last_term]["justiceName"].unique())
     P = build_pending(pending, hist, term, bench)
@@ -60,6 +61,18 @@ def main():
     out_json = PRED / f"OT{term}.json"
     existing = json.loads(out_json.read_text()) if out_json.exists() else {"cases": {}}
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    cal = pd.read_csv("results/calibration.csv") if pathlib.Path("results/calibration.csv").exists() \
+        else None
+
+    def hit_rate(p):
+        if cal is None:
+            return None
+        strength = abs(p - 0.5) * 2
+        for _, r in cal.iterrows():
+            if r["lo"] <= strength <= r["hi"]:
+                return dict(rate=round(float(r["hit_rate"]), 3), n=int(r["n"]))
+        return None
 
     for i, idx in enumerate(P.index):
         rec = pending.loc[idx]
@@ -74,11 +87,12 @@ def main():
         existing["cases"][key] = dict(
             docket=key, name=rec["name"], predicted_at=now,
             predicted_winner="petitioner" if p >= 0.5 else "respondent",
-            p_petitioner=round(p, 3), confidence=confidence_label(p),
+            p_petitioner=round(p, 3), confidence=confidence_label(p), backtest=hit_rate(p),
             petitioner=rec["petitioner_name"], respondent=rec["respondent_name"],
             from_court=cb.source_group(rec["caseSource"]),
             ruling_below=cb.LC_DISPOSITION.get(int(rec["lcDisposition"]), ""),
             issue=cb.issue_label(rec["issue"]),
+            argued=bool(pd.notna(row.get("arg_word_diff"))),
             reasons=reasons(contrib.loc[idx], row),
             similar=sim, similar_summary=similar_summary(sim),
             coding_notes=rec.get("notes", ""),
@@ -96,20 +110,27 @@ def write_markdown(data, path):
          "Each forecast was made before the decision and is kept in git history, so the "
          "commit date proves when it was made. \"p\" is the model's probability that the "
          "petitioner wins (the Court reverses or vacates).", "",
-         "| Case | Docket | Forecast | p(petitioner) | Confidence | Outcome |",
+         "| Case | Docket | Forecast | p(petitioner) | Backtest hit rate | Outcome |",
          "|---|---|---|---|---|---|"]
     items = sorted(data["cases"].values(), key=lambda c: -abs(c["p_petitioner"] - 0.5))
     for c in items:
         oc = c.get("outcome", "pending")
         mark = "" if oc == "pending" else (" ✓" if oc == c["predicted_winner"] else " ✗")
         L.append(f"| {c['name']} | {c['docket']} | {c['predicted_winner']} | "
-                 f"{c['p_petitioner']:.2f} | {c['confidence']} | {oc}{mark} |")
+                 f"{c['p_petitioner']:.2f} | "
+                 f"{(str(round(100 * c['backtest']['rate'])) + '%') if c.get('backtest') else ''} | "
+                 f"{oc}{mark} |")
     L.append("")
     for c in items:
         L += [f"## {c['name']} ({c['docket']})", "",
               f"**Forecast: {c['predicted_winner']} wins** "
               f"(p(petitioner) = {c['p_petitioner']:.2f}, {c['confidence']} confidence). "
               f"Made {c['predicted_at']}.", "",
+              *([f"In the 2000 to 2025 backtest, forecasts this strong were right "
+                 f"{c['backtest']['rate']:.0%} of the time ({c['backtest']['n']} cases).", ""]
+                if c.get("backtest") else []),
+              *(["No argument transcript was available yet, so this forecast does not use "
+                 "the oral argument signals.", ""] if not c.get("argued", True) else []),
               f"From the {c['from_court']}, which {c['ruling_below']}. Issue: {c['issue']}.", "",
               "**Why**", ""]
         for r in c["reasons"]:
