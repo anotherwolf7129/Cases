@@ -1,0 +1,51 @@
+{
+ "ID": 63948,
+ "name": "Abrams v. United States",
+ "href": "https://api.oyez.org/cases/2026/25-1236",
+ "view_count": 1,
+ "docket_number": "25-1236",
+ "additional_docket_numbers": null,
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "James P. Abrams",
+ "second_party": "United States",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1796364000
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55918"
+  }
+ ],
+ "lower_court": {
+  "ID": 8,
+  "name": "United States Court of Appeals for the Third Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/8"
+ },
+ "facts_of_the_case": "<p>James Abrams ran EthosGen, a clean energy startup. In 2017 and 2018, prosecutors say, he gave potential investors forged and altered documents that overstated the company\u2019s finances, customers, and contracts. Investors then put about $900,000 into EthosGen, and a university-linked incubator later added another $200,000. Prosecutors say Abrams moved much of that money through accounts he controlled and used about $800,000 to buy a house in South Carolina. He later told the incubator he had met conditions for further funding when he had not.</p>\n<p>A federal grand jury in the Middle District of Pennsylvania indicted Abrams on 48 counts, including wire fraud and aggravated identity theft. At his nine-day jury trial, after the government finished presenting its evidence, Abrams\u2019s lawyer moved for a judgment of acquittal under Federal Rule of Criminal Procedure 29, which asks the judge to end the case because the evidence cannot support a conviction. The lawyer said only: \u201cI move for judgment of acquittal on rule 29(a). I waive argument.\u201d The district court denied the motion, and the jury convicted Abrams on all counts.</p>\n<p>The district court sentenced Abrams to 72 months in prison and ordered restitution. Abrams appealed and argued that the evidence did not support his fraud and identity theft convictions. The U.S. Court of Appeals for the Third Circuit applied plain-error review, a harder standard for defendants than review from scratch, because his motion at trial gave no specific reasons. It affirmed the convictions and sentence, but it vacated the portion of the restitution order that covered the investors\u2019 attorneys\u2019 fees.</p>\n",
+ "question": "<p>If a defendant asks the trial judge to acquit without explaining why the evidence is weak, can the defendant fully challenge the evidence on appeal?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28188"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether a defendant who simply asks the trial judge to acquit because the evidence was too weak gets a full appeal on that point, or must have explained each specific weakness to the judge.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

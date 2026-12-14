@@ -31,9 +31,9 @@
   "name": "United States Court of Appeals for the Seventh Circuit",
   "href": "https://api.oyez.org/taxonomy/term/12"
  },
- "facts_of_the_case": "<p>Cook County, Illinois, enacted a law banning the possession, sale, and transfer of what it labels assault weapons. The ban covers more than 100 specifically named semiautomatic rifles, including AR-15 and AK-47 platform rifles, as well as any semiautomatic rifle that can accept a magazine holding more than ten rounds of ammunition and has at least one of several listed physical features, such as a folding stock, a pistol grip, or a barrel shroud. Anyone who possesses a banned rifle faces criminal penalties including up to six months in jail and a minimum $5,000 fine for a first offense. The AR-15 rifle has been sold to civilians since the 1960s and remains legal in the vast majority of states.</p>\n<p>Cutberto Viramontes and Christopher Khaya are Cook County residents who want to acquire semiautomatic rifles covered by the ban\u2014Viramontes wants an AR-15-style rifle for self-defense, and Khaya wants an IMI Galil semiautomatic rifle. Because the law bars them from doing so, they joined with two gun-rights organizations, Firearms Policy Coalition, Inc. and Second Amendment Foundation, and sued Cook County, arguing that the ban violates the Second and Fourteenth Amendments.</p>\n<p>Viramontes and Khaya filed suit in the U.S. District Court for the Northern District of Illinois in August 2021. After the district court granted summary judgment to Cook County in March 2024, petitioners appealed to the U.S. Court of Appeals for the Seventh Circuit, which affirmed in a summary order in June 2025. The Supreme Court then granted certiorari and consolidated this case with a related case for one hour of oral argument.</p>\n",
- "question": "<p>Does the Second Amendment protect an individual\u2019s right to own AR-15-style and similar semiautomatic rifles?</p>\n",
- "conclusion": null,
+ "facts_of_the_case": "<p>Cook County, Illinois, enacted a law banning the possession, sale, and transfer of what it labels assault weapons. The ban covers more than 100 specifically named semiautomatic rifles, including AR-15 and AK-47 platform rifles, as well as any semiautomatic rifle that can accept a magazine holding more than ten rounds of ammunition and has at least one of several listed physical features, such as a folding stock, a pistol grip, or a barrel shroud. Anyone who possesses a banned rifle faces criminal penalties including up to six months in jail and a minimum $5,000 fine for a first offense. The AR-15 rifle has been sold to civilians since the 1960s and remains legal in the vast majority of states.</p>\n<p>Cutberto Viramontes and Christopher Khaya are Cook County residents who want to acquire semiautomatic rifles covered by the ban\u2014Viramontes wants an AR-15-style rifle for self-defense, and Khaya wants an IMI Galil semiautomatic rifle. Because the law bars them from doing so, they joined with two gun-rights organizations, Firearms Policy Coalition, Inc. and Second Amendment Foundation, and sued Cook County, arguing that the ban violates the Second and Fourteenth Amendments.</p>\n<p>Viramontes and Khaya filed suit in the U.S. District Court for the Northern District of Illinois in August 2021. After the district court granted summary judgment to Cook County in March 2024, petitioners appealed to the U.S. Court of Appeals for the Seventh Circuit, which affirmed in a summary order in June 2025. The Supreme Court then granted certiorari and consolidated this case with a related case for one hour of oral argument.</p>\n\n",
+ "question": "<p>Does the Second Amendment protect an individual\u2019s right to own AR-15-style and similar semiautomatic rifles?</p>\n\n",
+ "conclusion": "<p>\u00a0</p>\n\n",
  "advocates": [
   {
    "advocate": {
@@ -81,7 +81,16 @@
    "href": "https://api.oyez.org/case_advocate/case_advocate/23969"
   }
  ],
- "oral_argument_audio": null,
+ "oral_argument_audio": [
+  {
+   "id": 25976,
+   "title": "Oral Argument - December 02, 2026",
+   "public_note": null,
+   "unavailable": false,
+   "display_title": null,
+   "href": "https://api.oyez.org/case_media/oral_argument_audio/25976"
+  }
+ ],
  "citation": {
   "volume": null,
   "page": null,
