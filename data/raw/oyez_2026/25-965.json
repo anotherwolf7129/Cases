@@ -32,8 +32,63 @@
  "facts_of_the_case": "<p>Daniel Grand, an observant Orthodox Jew, purchased a home in University Heights, Ohio in 2019. Because Orthodox Jewish practice prohibits driving on the Sabbath and High Holidays, Grand could not easily travel to nearby synagogues. His faith also requires adult males to pray in a minyan, a quorum of at least ten adult males. In January 2021, Grand emailed roughly a dozen community members proposing to host a minyan in a single room of his home on the Sabbath and High Holidays. The gatherings would involve no structural changes, no signage, no amplification, and no traffic, since participants would walk. A neighbor complained to Mayor Michael Dylan Brennan, who immediately contacted City Law Director Luke McConville. Within hours, McConville issued a cease-and-desist order (CADO) directing Grand to stop using his home as a place of religious assembly or as a synagogue without first obtaining a special use permit (SUP). The CADO threatened building code citations and additional legal remedies for non-compliance, defined neither \u201cshul\u201d nor \u201cplace of religious assembly,\u201d set no maximum number of permissible attendees, and provided no procedure to stay its effect pending review.</p>\n<p>Grand applied for an SUP, but the City unexpectedly converted the hearing to a \u201cquasi-judicial\u201d format\u2014apparently for the first time in city history\u2014which locked the evidentiary record at the outset and blocked Grand from submitting additional materials. Facing this hostile process and unable to supplement his application, Grand withdrew it. Mayor Brennan then issued a public pronouncement warning that any activities \u201cconsistent with\u201d those of a house of worship still required an SUP, that the City had previously sued and obtained a permanent injunction against another home-based Jewish prayer group, and that neighbors should report any suspicious activity at Grand's address for enforcement. Grand sued the City of University Heights and several officials in the district court, asserting First Amendment free exercise, free speech, and assembly violations, along with RLUIPA and due process claims.</p>\n<p>The district court granted summary judgment to the defendants and dismissed the core constitutional and RLUIPA claims without prejudice for lack of ripeness, concluding that no final land-use decision existed. The U.S. Court of Appeals for the Sixth Circuit affirmed, holding that Grand had \u201cmisapprehended\u201d the nature of the CADO and that his claims remained unripe absent a final determination from the planning commission, without separately analyzing whether the CADO and Mayor Brennan\u2019s post-withdrawal pronouncement independently chilled Grand\u2019s First Amendment rights.</p>\n",
  "question": "<p>Does the First Amendment\u2019s chilling-effect doctrine allow a plaintiff to bring a lawsuit based on government threats that deterred religious exercise and assembly, even without a final land-use decision from the government?</p>\n",
  "conclusion": null,
- "advocates": null,
- "oral_argument_audio": null,
+ "advocates": [
+  {
+   "advocate": {
+    "ID": 23018,
+    "name": "E. Joshua Rosenkranz",
+    "href": "https://api.oyez.org/people/e_joshua_rosenkranz",
+    "view_count": 0,
+    "last_name": "Rosenkranz",
+    "roles": null,
+    "thumbnail": null,
+    "length_of_service": 0,
+    "identifier": "e_joshua_rosenkranz"
+   },
+   "advocate_description": "for the Petitioner",
+   "href": "https://api.oyez.org/case_advocate/case_advocate/23978"
+  },
+  {
+   "advocate": {
+    "ID": 63866,
+    "name": "Aaron Z. Roper",
+    "href": "https://api.oyez.org/people/aaron_z_roper",
+    "view_count": 0,
+    "last_name": "Roper",
+    "roles": null,
+    "thumbnail": null,
+    "length_of_service": 0,
+    "identifier": "aaron_z_roper"
+   },
+   "advocate_description": "for the United States, as amicus curiae, supporting the Petitioner",
+   "href": "https://api.oyez.org/case_advocate/case_advocate/23979"
+  },
+  {
+   "advocate": {
+    "ID": 34185,
+    "name": "Lisa S. Blatt",
+    "href": "https://api.oyez.org/people/lisa_s_blatt",
+    "view_count": 0,
+    "last_name": "Blatt",
+    "roles": null,
+    "thumbnail": null,
+    "length_of_service": 0,
+    "identifier": "lisa_s_blatt"
+   },
+   "advocate_description": "for the Respondents",
+   "href": "https://api.oyez.org/case_advocate/case_advocate/23980"
+  }
+ ],
+ "oral_argument_audio": [
+  {
+   "id": 25979,
+   "title": "Oral Argument - December 09, 2026",
+   "public_note": null,
+   "unavailable": false,
+   "display_title": null,
+   "href": "https://api.oyez.org/case_media/oral_argument_audio/25979"
+  }
+ ],
  "citation": {
   "volume": null,
   "page": null,

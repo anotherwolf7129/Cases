@@ -32,8 +32,63 @@
  "facts_of_the_case": "<p>Arizona has required U.S. citizenship as a qualification to vote since statehood in 1912. In 2004, Arizona voters passed Proposition 200, which required voter-registration applicants to provide satisfactory documentary proof of citizenship. That requirement reached the Supreme Court in Arizona v. Inter Tribal Council of Arizona (2013), where the Court held the National Voter Registration Act (NVRA) preempted Arizona\u2019s demand that proof of citizenship accompany the federal voter-registration form, but the Court simultaneously recognized that state-developed registration forms may require information the federal form does not, including proof of citizenship.</p>\n<p>Seizing on that opening, Arizona\u2019s legislature enacted H.B. 2492 and H.B. 2243 in 2022, which required applicants using the state registration form to submit documentary proof of citizenship (such as a birth certificate, passport, or driver\u2019s license) and directed county recorders to reject state forms lacking that documentation. The 2022 laws also required county recorders to periodically cross-check citizenship databases and cancel the registrations of any individuals confirmed to be non-citizens. A separate wrinkle arose from a 2018 consent decree (the LULAC decree) in which a prior Arizona Secretary of State and the Maricopa County Recorder had agreed, without any finding of a federal violation, to register state-form applicants lacking proof of citizenship as either full-ballot or federal-only voters depending on whether citizenship could be confirmed through motor vehicle records.</p>\n<p>The district court retained jurisdiction over the LULAC decree only until December 31, 2020, and the decree bound only those two officials. Eight groups of plaintiffs\u2014including the Democratic National Committee, the Arizona Democratic Party, the federal government, and several nonprofit organizations\u2014filed consolidated pre-enforcement challenges to Arizona\u2019s 2022 laws in the U.S. District Court for the District of Arizona, arguing the laws violated the NVRA, the LULAC consent decree, the Civil Rights Act, and the Equal Protection Clause; the Republican National Committee intervened as a defendant. The district court ruled largely for plaintiffs, enjoining Arizona\u2019s proof-of-citizenship requirement for state-form applicants (relying on the LULAC consent decree) and holding that the NVRA\u2019s 90-day quiet period barred Arizona from systematically canceling noncitizen registrations within 90 days of a federal election.</p>\n<p>The RNC and Arizona legislative leaders appealed to the U.S. Court of Appeals for the Ninth Circuit, which affirmed the district court\u2019s injunction in a divided panel opinion issued February 25, 2025, and denied rehearing en banc on September 22, 2025; the Supreme Court had previously granted a partial emergency stay allowing Arizona to enforce its proof-of-citizenship requirement for state-form applicants during the pendency of the litigation.</p>\n",
  "question": "<p>Does the National Voter Registration Act or a federal consent decree prohibit Arizona from requiring voter-registration applicants to provide documentary proof of U.S. citizenship, and does the National Voter Registration Act prohibit Arizona from canceling the registrations of non-citizens within 90 days of a federal election?</p>\n",
  "conclusion": null,
- "advocates": null,
- "oral_argument_audio": null,
+ "advocates": [
+  {
+   "advocate": {
+    "ID": 63949,
+    "name": "Gilbert C. Dickey",
+    "href": "https://api.oyez.org/people/gilbert_c_dickey",
+    "view_count": 1,
+    "last_name": "Dickey",
+    "roles": null,
+    "thumbnail": null,
+    "length_of_service": 0,
+    "identifier": "gilbert_c_dickey"
+   },
+   "advocate_description": "for the Petitioner",
+   "href": "https://api.oyez.org/case_advocate/case_advocate/23973"
+  },
+  {
+   "advocate": {
+    "ID": 56093,
+    "name": "Hashim M. Mooppan",
+    "href": "https://api.oyez.org/people/hashim_m_mooppan",
+    "view_count": 0,
+    "last_name": "Mooppan",
+    "roles": null,
+    "thumbnail": null,
+    "length_of_service": 0,
+    "identifier": "hashim_m_mooppan"
+   },
+   "advocate_description": "for the United States, as amicus curiae, supporting the Petitioner",
+   "href": "https://api.oyez.org/case_advocate/case_advocate/23974"
+  },
+  {
+   "advocate": {
+    "ID": 63950,
+    "name": "Danielle M. Lang",
+    "href": "https://api.oyez.org/people/danielle_m_lang",
+    "view_count": 1,
+    "last_name": "Lang",
+    "roles": null,
+    "thumbnail": null,
+    "length_of_service": 0,
+    "identifier": "danielle_m_lang"
+   },
+   "advocate_description": "for the Respondents",
+   "href": "https://api.oyez.org/case_advocate/case_advocate/23975"
+  }
+ ],
+ "oral_argument_audio": [
+  {
+   "id": 25978,
+   "title": "Oral Argument - December 08, 2026",
+   "public_note": null,
+   "unavailable": false,
+   "display_title": null,
+   "href": "https://api.oyez.org/case_media/oral_argument_audio/25978"
+  }
+ ],
  "citation": {
   "volume": null,
   "page": null,

@@ -1582,7 +1582,8 @@
     }
    ],
    "similar_summary": "Petitioners won 3 of the 5 most similar decided cases.",
-   "coding_notes": "Sixth Circuit affirmed dismissal of VPPA claim"
+   "coding_notes": "Sixth Circuit affirmed dismissal of VPPA claim",
+   "outcome": "petitioner"
   },
   "25-246": {
    "docket": "25-246",
@@ -1699,8 +1700,8 @@
  ],
  "code_version": "c13e6b4",
  "score": {
-  "decided": 0,
-  "correct": 0,
-  "accuracy": null
+  "decided": 1,
+  "correct": 1,
+  "accuracy": 1.0
  }
 }

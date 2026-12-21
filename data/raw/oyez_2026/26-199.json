@@ -1,0 +1,53 @@
+{
+ "ID": 63951,
+ "name": "Horseracing Integrity and Safety Authority v. National Horsemen's Benevolent and Protective Ass'n",
+ "href": "https://api.oyez.org/cases/2026/26-199",
+ "view_count": 1,
+ "docket_number": "26-199",
+ "additional_docket_numbers": [
+  "26-201"
+ ],
+ "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
+ "first_party": "Horseracing Integrity and Safety Authority, Incorporated, et al.",
+ "second_party": "National Horsemen's Benevolent and Protective Association",
+ "timeline": [
+  {
+   "event": "Granted",
+   "dates": [
+    1796968800
+   ],
+   "href": "https://api.oyez.org/case_timeline/case_timeline/55920"
+  }
+ ],
+ "lower_court": {
+  "ID": 10,
+  "name": "United States Court of Appeals for the Fifth Circuit",
+  "href": "https://api.oyez.org/taxonomy/term/10"
+ },
+ "facts_of_the_case": "<p>Congress passed the Horseracing Integrity and Safety Act in 2020 after a series of horse deaths and doping scandals under a patchwork of state regulations. The law creates a private, nonprofit corporation, the Horseracing Integrity and Safety Authority, to help develop and enforce national racetrack safety, anti-doping, and medication rules. The Federal Trade Commission oversees the Authority. The Authority proposes rules, but the Commission must approve them. The Authority can investigate violations and impose penalties, and the Commission can review those penalties from the start, including by hearing new evidence, and can pause them while it reviews. The law also lets the Authority issue subpoenas and file federal lawsuits, but the Authority has not used those powers.</p>\n<p>In 2021, the National Horsemen\u2019s Benevolent and Protective Association and several state chapters sued in federal court in Texas. They argued the law unconstitutionally gives government power to a private group. They sued the Authority, its officials, the Commission, and its commissioners. The State of Texas and the Texas Racing Commission joined their side, and Texas racetracks and a horsemen\u2019s partnership filed a similar lawsuit. In 2022, the U.S. Court of Appeals for the Fifth Circuit found a problem with the original law, because the Commission could not change the Authority\u2019s rules. Congress then amended the law in December 2022 to let the Commission modify the Authority\u2019s rules, and the challengers amended their complaints.</p>\n<p>After a trial, the district court ruled for the Authority and the Commission. The Fifth Circuit upheld the amended law\u2019s rulemaking provisions but ruled that the law\u2019s enforcement provisions are unconstitutional on their face. The Supreme Court later sent the case back for another look in light of one of its recent decisions on a similar private-group question, and in June 2026 the Fifth Circuit reissued its ruling that the enforcement provisions are facially unconstitutional.</p>\n",
+ "question": "<p>Does a federal law that lets a private nonprofit enforce horseracing safety and anti-doping rules, under Federal Trade Commission oversight, unlawfully give government power to a private group?</p>\n",
+ "conclusion": null,
+ "advocates": null,
+ "oral_argument_audio": null,
+ "citation": {
+  "volume": null,
+  "page": null,
+  "year": null,
+  "href": "https://api.oyez.org/case_citation/case_citation/28189"
+ },
+ "decisions": null,
+ "first_party_label": "Petitioner",
+ "second_party_label": "Respondent",
+ "heard_by": [
+  null
+ ],
+ "decided_by": null,
+ "term": "2026",
+ "location": null,
+ "opinion_announcement": null,
+ "description": "A case in which the Court will decide whether Congress violated the Constitution by letting a private nonprofit group enforce federal horseracing safety and anti-doping rules under the Federal Trade Commission\u2019s oversight.",
+ "written_opinion": null,
+ "related_cases": null,
+ "justia_url": null,
+ "argument2_url": null
+}

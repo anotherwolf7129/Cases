@@ -34,8 +34,48 @@
  "facts_of_the_case": "<p>When the government issues a final removal order against a noncitizen, that order designates a specific country to which the person will be removed. Beginning in early 2025, the Department of Homeland Security began sending noncitizens with final removal orders to countries never mentioned in those orders \u2014 what the parties call third-country removals. In February 2025, U.S. Immigration and Customs Enforcement issued an internal directive instructing officers to identify noncitizens who had received protection from removal to a specific country and to assess whether those individuals could instead be sent elsewhere. One named plaintiff, O.C.G., had been granted protection from removal to Guatemala, his country of citizenship; under the new policy, DHS removed him to Mexico, from which Mexico then deported him back to Guatemala.</p>\n<p>In March 2025, four noncitizens with final removal orders filed a class action alleging that DHS was conducting third-country removals without providing effective notice of the intended destination or a meaningful chance to argue that they faced a risk of persecution or torture there. DHS responded by issuing a written policy document in March 2025, later supplemented by a memorandum in July 2025 \u2014 together called the Guidance. Under the Guidance, when a receiving country has given diplomatic assurances that removed noncitizens will not be persecuted or tortured, DHS may proceed with a third-country removal without providing any notice. When no such assurances exist, the Guidance calls for notifying the noncitizen of the intended destination and allows them to affirmatively state a fear before removal \u2014 generally within 24 hours or less \u2014 but does not require officers to ask whether the person has any such fear. The district court certified a class of all noncitizens with final removal orders who were removed or would be removed on or after February 18, 2025, to a country not previously identified in their removal proceedings.</p>\n<p>The U.S. District Court for the District of Massachusetts entered final judgment for the class and set aside the Guidance. The U.S. Court of Appeals for the First Circuit affirmed in part and vacated in part.</p>\n",
  "question": "<p>Does federal immigration law require the government to notify noncitizens and give them an opportunity to assert fear of persecution or torture before removing them to a country not named in their removal orders?</p>\n",
  "conclusion": null,
- "advocates": null,
- "oral_argument_audio": null,
+ "advocates": [
+  {
+   "advocate": {
+    "ID": 63054,
+    "name": "D. John Sauer",
+    "href": "https://api.oyez.org/people/d_john_sauer",
+    "view_count": 0,
+    "last_name": "Sauer",
+    "roles": null,
+    "thumbnail": null,
+    "length_of_service": 0,
+    "identifier": "d_john_sauer"
+   },
+   "advocate_description": "for the Petitioner",
+   "href": "https://api.oyez.org/case_advocate/case_advocate/23976"
+  },
+  {
+   "advocate": {
+    "ID": 63443,
+    "name": "Matthew H. Adams",
+    "href": "https://api.oyez.org/people/matthew_h_adams",
+    "view_count": 0,
+    "last_name": "Adams",
+    "roles": null,
+    "thumbnail": null,
+    "length_of_service": 0,
+    "identifier": "matthew_h_adams"
+   },
+   "advocate_description": "for the Respondents",
+   "href": "https://api.oyez.org/case_advocate/case_advocate/23977"
+  }
+ ],
+ "oral_argument_audio": [
+  {
+   "id": 25980,
+   "title": "Oral Argument - December 09, 2026",
+   "public_note": null,
+   "unavailable": false,
+   "display_title": null,
+   "href": "https://api.oyez.org/case_media/oral_argument_audio/25980"
+  }
+ ],
  "citation": {
   "volume": null,
   "page": null,
